@@ -1,0 +1,285 @@
+[
+ {
+  "kind": "path",
+  "betti_recursion": [
+   2,
+   2,
+   2,
+   2
+  ],
+  "betti_exact": [
+   2,
+   2,
+   2,
+   2
+  ],
+  "match": true,
+  "sec_recursion": 0.0,
+  "sec_exact": 0.02
+ },
+ {
+  "kind": "path",
+  "betti_recursion": [
+   1,
+   0
+  ],
+  "betti_exact": [
+   1
+  ],
+  "match": true,
+  "sec_recursion": 0.0,
+  "sec_exact": 0.0
+ },
+ {
+  "kind": "path",
+  "betti_recursion": [
+   3,
+   3,
+   2,
+   2
+  ],
+  "betti_exact": [
+   3,
+   3,
+   2,
+   2
+  ],
+  "match": true,
+  "sec_recursion": 0.0,
+  "sec_exact": 0.03
+ },
+ {
+  "kind": "path",
+  "betti_recursion": [
+   2,
+   2,
+   2,
+   2
+  ],
+  "betti_exact": [
+   2,
+   2,
+   2,
+   2
+  ],
+  "match": true,
+  "sec_recursion": 0.0,
+  "sec_exact": 0.03
+ },
+ {
+  "kind": "path",
+  "betti_recursion": [
+   3,
+   4,
+   4,
+   4
+  ],
+  "betti_exact": [
+   3,
+   4,
+   4,
+   4
+  ],
+  "match": true,
+  "sec_recursion": 0.01,
+  "sec_exact": 0.04
+ },
+ {
+  "kind": "cycle",
+  "betti_recursion": [
+   3,
+   5,
+   9,
+   16
+  ],
+  "betti_exact": [
+   3,
+   5,
+   9,
+   16
+  ],
+  "match": true,
+  "sec_recursion": 0.02,
+  "sec_exact": 0.1
+ },
+ {
+  "kind": "cycle",
+  "betti_recursion": [
+   2,
+   3,
+   6,
+   12
+  ],
+  "betti_exact": [
+   2,
+   3,
+   6,
+   12
+  ],
+  "match": true,
+  "sec_recursion": 0.01,
+  "sec_exact": 0.04
+ },
+ {
+  "kind": "cycle",
+  "betti_recursion": [
+   3,
+   6,
+   11,
+   20
+  ],
+  "betti_exact": [
+   3,
+   6,
+   11,
+   20
+  ],
+  "match": true,
+  "sec_recursion": 0.02,
+  "sec_exact": 0.11
+ },
+ {
+  "kind": "cycle",
+  "betti_recursion": [
+   3,
+   6,
+   12,
+   22
+  ],
+  "betti_exact": [
+   3,
+   6,
+   12,
+   22
+  ],
+  "match": true,
+  "sec_recursion": 0.03,
+  "sec_exact": 0.15
+ },
+ {
+  "kind": "cycle",
+  "betti_recursion": [
+   2,
+   3,
+   4,
+   7
+  ],
+  "betti_exact": [
+   2,
+   3,
+   4,
+   7
+  ],
+  "match": true,
+  "sec_recursion": 0.0,
+  "sec_exact": 0.02
+ },
+ {
+  "kind": "grid",
+  "betti_recursion": [
+   3,
+   9,
+   40,
+   188
+  ],
+  "betti_exact": [
+   3,
+   9,
+   40,
+   188
+  ],
+  "match": true,
+  "sec_recursion": 1.2,
+  "sec_exact": 19.67
+ },
+ {
+  "kind": "grid",
+  "betti_recursion": [
+   3,
+   9,
+   41,
+   196
+  ],
+  "betti_exact": [
+   3,
+   9,
+   41,
+   196
+  ],
+  "match": true,
+  "sec_recursion": 1.32,
+  "sec_exact": 23.37
+ },
+ {
+  "kind": "grid",
+  "betti_recursion": [
+   3,
+   12,
+   57,
+   274
+  ],
+  "betti_exact": [
+   3,
+   12,
+   57,
+   274
+  ],
+  "match": true,
+  "sec_recursion": 3.05,
+  "sec_exact": 55.95
+ },
+ {
+  "kind": "grid",
+  "betti_recursion": [
+   2,
+   7,
+   34,
+   160
+  ],
+  "betti_exact": [
+   2,
+   7,
+   34,
+   160
+  ],
+  "match": true,
+  "sec_recursion": 0.95,
+  "sec_exact": 14.26
+ },
+ {
+  "kind": "grid",
+  "betti_recursion": [
+   3,
+   10,
+   45,
+   214
+  ],
+  "betti_exact": [
+   3,
+   10,
+   45,
+   214
+  ],
+  "match": true,
+  "sec_recursion": 1.64,
+  "sec_exact": 27.88
+ },
+ {
+  "kind": "grid",
+  "betti_recursion": [
+   2,
+   7,
+   38,
+   192
+  ],
+  "betti_exact": [
+   2,
+   7,
+   38,
+   192
+  ],
+  "match": true,
+  "sec_recursion": 1.21,
+  "sec_exact": 24.76
+ }
+]

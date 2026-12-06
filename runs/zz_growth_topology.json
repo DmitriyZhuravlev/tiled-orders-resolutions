@@ -1,0 +1,997 @@
+{
+ "tree": {
+  "rows": [
+   {
+    "n": 11,
+    "k": 3,
+    "betti": [
+     2,
+     1
+    ],
+    "finite": true,
+    "bounded": true
+   },
+   {
+    "n": 8,
+    "k": 3,
+    "betti": [
+     3,
+     4,
+     4,
+     4,
+     4,
+     4
+    ],
+    "finite": false,
+    "bounded": true
+   },
+   {
+    "n": 9,
+    "k": 3,
+    "betti": [
+     3,
+     4,
+     4,
+     4,
+     4,
+     4
+    ],
+    "finite": false,
+    "bounded": true
+   },
+   {
+    "n": 8,
+    "k": 3,
+    "betti": [
+     3,
+     4,
+     4,
+     4,
+     4,
+     4
+    ],
+    "finite": false,
+    "bounded": true
+   },
+   {
+    "n": 7,
+    "k": 2,
+    "betti": [
+     2,
+     1
+    ],
+    "finite": true,
+    "bounded": true
+   },
+   {
+    "n": 11,
+    "k": 3,
+    "betti": [
+     3,
+     3,
+     2,
+     2,
+     2,
+     2
+    ],
+    "finite": false,
+    "bounded": true
+   },
+   {
+    "n": 10,
+    "k": 2,
+    "betti": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "finite": false,
+    "bounded": true
+   },
+   {
+    "n": 10,
+    "k": 2,
+    "betti": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "finite": false,
+    "bounded": true
+   },
+   {
+    "n": 9,
+    "k": 3,
+    "betti": [
+     3,
+     4,
+     4,
+     4,
+     4,
+     4
+    ],
+    "finite": false,
+    "bounded": true
+   },
+   {
+    "n": 8,
+    "k": 3,
+    "betti": [
+     3,
+     4,
+     4,
+     4,
+     4,
+     4
+    ],
+    "finite": false,
+    "bounded": true
+   },
+   {
+    "n": 11,
+    "k": 3,
+    "betti": [
+     3,
+     3,
+     2,
+     2,
+     2,
+     2
+    ],
+    "finite": false,
+    "bounded": true
+   },
+   {
+    "n": 10,
+    "k": 3,
+    "betti": [
+     3,
+     4,
+     4,
+     4,
+     4,
+     4
+    ],
+    "finite": false,
+    "bounded": true
+   },
+   {
+    "n": 10,
+    "k": 3,
+    "betti": [
+     3,
+     4,
+     4,
+     4,
+     4,
+     4
+    ],
+    "finite": false,
+    "bounded": true
+   },
+   {
+    "n": 7,
+    "k": 2,
+    "betti": [
+     1
+    ],
+    "finite": true,
+    "bounded": true
+   },
+   {
+    "n": 9,
+    "k": 3,
+    "betti": [
+     3,
+     4,
+     4,
+     4,
+     4,
+     4
+    ],
+    "finite": false,
+    "bounded": true
+   },
+   {
+    "n": 8,
+    "k": 2,
+    "betti": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "finite": false,
+    "bounded": true
+   },
+   {
+    "n": 7,
+    "k": 2,
+    "betti": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "finite": false,
+    "bounded": true
+   },
+   {
+    "n": 7,
+    "k": 3,
+    "betti": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "finite": false,
+    "bounded": true
+   },
+   {
+    "n": 11,
+    "k": 2,
+    "betti": [
+     2,
+     1
+    ],
+    "finite": true,
+    "bounded": true
+   },
+   {
+    "n": 9,
+    "k": 3,
+    "betti": [
+     3,
+     3,
+     2,
+     2,
+     2,
+     2
+    ],
+    "finite": false,
+    "bounded": true
+   },
+   {
+    "n": 8,
+    "k": 3,
+    "betti": [
+     3,
+     4,
+     4,
+     4,
+     4,
+     4
+    ],
+    "finite": false,
+    "bounded": true
+   },
+   {
+    "n": 10,
+    "k": 3,
+    "betti": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "finite": false,
+    "bounded": true
+   },
+   {
+    "n": 11,
+    "k": 2,
+    "betti": [
+     2,
+     1
+    ],
+    "finite": true,
+    "bounded": true
+   },
+   {
+    "n": 11,
+    "k": 2,
+    "betti": [
+     2,
+     1
+    ],
+    "finite": true,
+    "bounded": true
+   },
+   {
+    "n": 9,
+    "k": 3,
+    "betti": [
+     3,
+     3,
+     2,
+     2,
+     2,
+     2
+    ],
+    "finite": false,
+    "bounded": true
+   }
+  ],
+  "bounded": 25,
+  "total": 25,
+  "max_last": 4
+ },
+ "cycle": {
+  "rows": [
+   {
+    "n": 10,
+    "k": 3,
+    "betti": [
+     2,
+     3,
+     6,
+     12,
+     24,
+     48
+    ],
+    "finite": false,
+    "bounded": false
+   },
+   {
+    "n": 8,
+    "k": 3,
+    "betti": [
+     3,
+     4,
+     7,
+     14,
+     28,
+     56
+    ],
+    "finite": false,
+    "bounded": false
+   },
+   {
+    "n": 10,
+    "k": 2,
+    "betti": [
+     2,
+     4,
+     7,
+     13,
+     23,
+     41
+    ],
+    "finite": false,
+    "bounded": false
+   },
+   {
+    "n": 7,
+    "k": 2,
+    "betti": [
+     1
+    ],
+    "finite": true,
+    "bounded": true
+   },
+   {
+    "n": 10,
+    "k": 3,
+    "betti": [
+     2,
+     4,
+     8,
+     16,
+     32,
+     64
+    ],
+    "finite": false,
+    "bounded": false
+   },
+   {
+    "n": 8,
+    "k": 3,
+    "betti": [
+     2,
+     4,
+     8,
+     16,
+     32,
+     64
+    ],
+    "finite": false,
+    "bounded": false
+   },
+   {
+    "n": 9,
+    "k": 2,
+    "betti": [
+     2,
+     4,
+     8,
+     15,
+     28,
+     51
+    ],
+    "finite": false,
+    "bounded": false
+   },
+   {
+    "n": 11,
+    "k": 3,
+    "betti": [
+     2,
+     3,
+     6,
+     11,
+     19,
+     32
+    ],
+    "finite": false,
+    "bounded": false
+   },
+   {
+    "n": 9,
+    "k": 2,
+    "betti": [
+     2,
+     4,
+     8,
+     16,
+     32,
+     64
+    ],
+    "finite": false,
+    "bounded": false
+   },
+   {
+    "n": 9,
+    "k": 2,
+    "betti": [
+     2,
+     3,
+     6,
+     12,
+     24,
+     48
+    ],
+    "finite": false,
+    "bounded": false
+   },
+   {
+    "n": 9,
+    "k": 2,
+    "betti": [
+     2,
+     3,
+     6,
+     12,
+     24,
+     48
+    ],
+    "finite": false,
+    "bounded": false
+   },
+   {
+    "n": 7,
+    "k": 2,
+    "betti": [
+     1
+    ],
+    "finite": true,
+    "bounded": true
+   },
+   {
+    "n": 9,
+    "k": 2,
+    "betti": [
+     2,
+     3,
+     5,
+     7,
+     10,
+     14
+    ],
+    "finite": false,
+    "bounded": false
+   },
+   {
+    "n": 10,
+    "k": 2,
+    "betti": [
+     2,
+     2,
+     3,
+     6,
+     10,
+     16
+    ],
+    "finite": false,
+    "bounded": false
+   },
+   {
+    "n": 9,
+    "k": 2,
+    "betti": [
+     2,
+     4,
+     8,
+     16,
+     32,
+     64
+    ],
+    "finite": false,
+    "bounded": false
+   },
+   {
+    "n": 7,
+    "k": 2,
+    "betti": [
+     2,
+     3,
+     6,
+     12,
+     24,
+     48
+    ],
+    "finite": false,
+    "bounded": false
+   },
+   {
+    "n": 7,
+    "k": 2,
+    "betti": [
+     1
+    ],
+    "finite": true,
+    "bounded": true
+   },
+   {
+    "n": 10,
+    "k": 2,
+    "betti": [
+     2,
+     3,
+     5,
+     7,
+     9,
+     11
+    ],
+    "finite": false,
+    "bounded": false
+   },
+   {
+    "n": 8,
+    "k": 3,
+    "betti": [
+     3,
+     5,
+     7,
+     10,
+     15,
+     24
+    ],
+    "finite": false,
+    "bounded": false
+   },
+   {
+    "n": 9,
+    "k": 2,
+    "betti": [
+     2,
+     4,
+     6,
+     8,
+     12,
+     18
+    ],
+    "finite": false,
+    "bounded": false
+   },
+   {
+    "n": 8,
+    "k": 2,
+    "betti": [
+     2,
+     2,
+     3,
+     6,
+     12,
+     24
+    ],
+    "finite": false,
+    "bounded": false
+   },
+   {
+    "n": 11,
+    "k": 2,
+    "betti": [
+     2,
+     3,
+     6,
+     12,
+     24,
+     48
+    ],
+    "finite": false,
+    "bounded": false
+   },
+   {
+    "n": 8,
+    "k": 2,
+    "betti": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "finite": false,
+    "bounded": false
+   },
+   {
+    "n": 10,
+    "k": 3,
+    "betti": [
+     3,
+     6,
+     10,
+     16,
+     25,
+     42
+    ],
+    "finite": false,
+    "bounded": false
+   },
+   {
+    "n": 8,
+    "k": 3,
+    "betti": [
+     2,
+     3,
+     4,
+     7,
+     13,
+     25
+    ],
+    "finite": false,
+    "bounded": false
+   }
+  ],
+  "bounded": 3,
+  "total": 25,
+  "max_last": 64
+ },
+ "unicyclic": {
+  "rows": [
+   {
+    "n": 10,
+    "k": 2,
+    "betti": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "finite": false,
+    "bounded": true
+   },
+   {
+    "n": 10,
+    "k": 2,
+    "betti": [
+     1
+    ],
+    "finite": true,
+    "bounded": true
+   },
+   {
+    "n": 8,
+    "k": 2,
+    "betti": [
+     2,
+     1
+    ],
+    "finite": true,
+    "bounded": true
+   },
+   {
+    "n": 8,
+    "k": 2,
+    "betti": [
+     1
+    ],
+    "finite": true,
+    "bounded": true
+   },
+   {
+    "n": 8,
+    "k": 2,
+    "betti": [
+     2,
+     3,
+     5,
+     8,
+     13,
+     21
+    ],
+    "finite": false,
+    "bounded": false
+   },
+   {
+    "n": 10,
+    "k": 2,
+    "betti": [
+     2,
+     4,
+     8,
+     14,
+     26,
+     50
+    ],
+    "finite": false,
+    "bounded": false
+   },
+   {
+    "n": 8,
+    "k": 2,
+    "betti": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "finite": false,
+    "bounded": true
+   },
+   {
+    "n": 11,
+    "k": 3,
+    "betti": [
+     3,
+     4,
+     4,
+     4,
+     4,
+     4
+    ],
+    "finite": false,
+    "bounded": true
+   },
+   {
+    "n": 10,
+    "k": 3,
+    "betti": [
+     3,
+     4,
+     6,
+     12,
+     24,
+     48
+    ],
+    "finite": false,
+    "bounded": false
+   },
+   {
+    "n": 7,
+    "k": 2,
+    "betti": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "finite": false,
+    "bounded": true
+   },
+   {
+    "n": 10,
+    "k": 2,
+    "betti": [
+     2,
+     3,
+     6,
+     12,
+     24,
+     48
+    ],
+    "finite": false,
+    "bounded": false
+   },
+   {
+    "n": 9,
+    "k": 3,
+    "betti": [
+     2,
+     3,
+     6,
+     12,
+     24,
+     48
+    ],
+    "finite": false,
+    "bounded": false
+   },
+   {
+    "n": 7,
+    "k": 3,
+    "betti": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "finite": false,
+    "bounded": true
+   },
+   {
+    "n": 8,
+    "k": 2,
+    "betti": [
+     2,
+     1
+    ],
+    "finite": true,
+    "bounded": true
+   },
+   {
+    "n": 10,
+    "k": 2,
+    "betti": [
+     2,
+     1
+    ],
+    "finite": true,
+    "bounded": true
+   },
+   {
+    "n": 10,
+    "k": 2,
+    "betti": [
+     1
+    ],
+    "finite": true,
+    "bounded": true
+   },
+   {
+    "n": 7,
+    "k": 3,
+    "betti": [
+     2,
+     4,
+     7,
+     12,
+     22,
+     39
+    ],
+    "finite": false,
+    "bounded": false
+   },
+   {
+    "n": 9,
+    "k": 2,
+    "betti": [
+     2,
+     1
+    ],
+    "finite": true,
+    "bounded": true
+   },
+   {
+    "n": 9,
+    "k": 3,
+    "betti": [
+     3,
+     4,
+     6,
+     12,
+     24,
+     48
+    ],
+    "finite": false,
+    "bounded": false
+   },
+   {
+    "n": 7,
+    "k": 3,
+    "betti": [
+     3,
+     5,
+     8,
+     14,
+     26,
+     50
+    ],
+    "finite": false,
+    "bounded": false
+   },
+   {
+    "n": 11,
+    "k": 3,
+    "betti": [
+     3,
+     5,
+     8,
+     14,
+     26,
+     50
+    ],
+    "finite": false,
+    "bounded": false
+   },
+   {
+    "n": 9,
+    "k": 3,
+    "betti": [
+     3,
+     5,
+     8,
+     14,
+     26,
+     50
+    ],
+    "finite": false,
+    "bounded": false
+   },
+   {
+    "n": 8,
+    "k": 3,
+    "betti": [
+     3,
+     5,
+     8,
+     14,
+     26,
+     50
+    ],
+    "finite": false,
+    "bounded": false
+   },
+   {
+    "n": 8,
+    "k": 3,
+    "betti": [
+     1
+    ],
+    "finite": true,
+    "bounded": true
+   },
+   {
+    "n": 10,
+    "k": 2,
+    "betti": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "finite": false,
+    "bounded": true
+   }
+  ],
+  "bounded": 14,
+  "total": 25,
+  "max_last": 50
+ }
+}

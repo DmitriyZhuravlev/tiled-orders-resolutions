@@ -1,0 +1,30 @@
+{
+ "L1 (4-nb)": {
+  "fields": 30,
+  "labels_subset_adjacent": 30,
+  "adjacent_all_labelled": 28,
+  "missing_pairs": 2,
+  "adjacent_pairs": 359
+ },
+ "8-nb unit": {
+  "fields": 30,
+  "labels_subset_adjacent": 30,
+  "adjacent_all_labelled": 26,
+  "missing_pairs": 4,
+  "adjacent_pairs": 280
+ },
+ "chamfer 3-4": {
+  "fields": 30,
+  "labels_subset_adjacent": 30,
+  "adjacent_all_labelled": 24,
+  "missing_pairs": 6,
+  "adjacent_pairs": 324
+ },
+ "chamfer 5-7": {
+  "fields": 30,
+  "labels_subset_adjacent": 30,
+  "adjacent_all_labelled": 24,
+  "missing_pairs": 7,
+  "adjacent_pairs": 352
+ }
+}

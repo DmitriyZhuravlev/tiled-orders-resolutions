@@ -1,0 +1,850 @@
+[
+ {
+  "n": 8,
+  "k": 3,
+  "betti": [
+   3,
+   4,
+   8,
+   16,
+   32,
+   64,
+   128
+  ],
+  "bounded": false,
+  "echo_free": false,
+  "agree": true
+ },
+ {
+  "n": 6,
+  "k": 2,
+  "betti": [
+   2,
+   3,
+   6,
+   11,
+   20,
+   37,
+   69
+  ],
+  "bounded": false,
+  "echo_free": false,
+  "agree": true
+ },
+ {
+  "n": 9,
+  "k": 3,
+  "betti": [
+   3,
+   6,
+   12,
+   24,
+   48,
+   96,
+   192
+  ],
+  "bounded": false,
+  "echo_free": false,
+  "agree": true
+ },
+ {
+  "n": 8,
+  "k": 2,
+  "betti": [
+   2,
+   3,
+   6,
+   11,
+   19,
+   31,
+   49
+  ],
+  "bounded": false,
+  "echo_free": false,
+  "agree": true
+ },
+ {
+  "n": 12,
+  "k": 2,
+  "betti": [
+   2,
+   3,
+   5,
+   8,
+   12,
+   17,
+   23
+  ],
+  "bounded": false,
+  "echo_free": false,
+  "agree": true
+ },
+ {
+  "n": 6,
+  "k": 2,
+  "betti": [
+   2,
+   3,
+   6,
+   12,
+   24,
+   48,
+   96
+  ],
+  "bounded": false,
+  "echo_free": false,
+  "agree": true
+ },
+ {
+  "n": 7,
+  "k": 3,
+  "betti": [
+   3,
+   6,
+   11,
+   20,
+   36,
+   65,
+   121
+  ],
+  "bounded": false,
+  "echo_free": false,
+  "agree": true
+ },
+ {
+  "n": 6,
+  "k": 2,
+  "betti": [
+   2,
+   3,
+   6,
+   12,
+   24,
+   48,
+   96
+  ],
+  "bounded": false,
+  "echo_free": false,
+  "agree": true
+ },
+ {
+  "n": 6,
+  "k": 2,
+  "betti": [
+   2,
+   3,
+   5,
+   8,
+   14,
+   26,
+   48
+  ],
+  "bounded": false,
+  "echo_free": false,
+  "agree": true
+ },
+ {
+  "n": 9,
+  "k": 2,
+  "betti": [
+   2,
+   3,
+   6,
+   12,
+   24,
+   48,
+   96
+  ],
+  "bounded": false,
+  "echo_free": false,
+  "agree": true
+ },
+ {
+  "n": 11,
+  "k": 2,
+  "betti": [
+   2,
+   3,
+   6,
+   12,
+   24,
+   48,
+   96
+  ],
+  "bounded": false,
+  "echo_free": false,
+  "agree": true
+ },
+ {
+  "n": 10,
+  "k": 2,
+  "betti": [
+   2,
+   3,
+   5,
+   10,
+   18,
+   35,
+   66
+  ],
+  "bounded": false,
+  "echo_free": false,
+  "agree": true
+ },
+ {
+  "n": 7,
+  "k": 3,
+  "betti": [
+   3,
+   6,
+   11,
+   20,
+   38,
+   74,
+   146
+  ],
+  "bounded": false,
+  "echo_free": false,
+  "agree": true
+ },
+ {
+  "n": 9,
+  "k": 2,
+  "betti": [
+   2,
+   4,
+   8,
+   16,
+   32,
+   64,
+   128
+  ],
+  "bounded": false,
+  "echo_free": false,
+  "agree": true
+ },
+ {
+  "n": 12,
+  "k": 2,
+  "betti": [
+   2,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "bounded": false,
+  "echo_free": true,
+  "agree": false
+ },
+ {
+  "n": 9,
+  "k": 2,
+  "betti": [
+   2,
+   3,
+   5,
+   10,
+   19,
+   37,
+   70
+  ],
+  "bounded": false,
+  "echo_free": false,
+  "agree": true
+ },
+ {
+  "n": 6,
+  "k": 2,
+  "betti": [
+   2,
+   3,
+   5,
+   7,
+   9,
+   11,
+   13
+  ],
+  "bounded": false,
+  "echo_free": false,
+  "agree": true
+ },
+ {
+  "n": 7,
+  "k": 3,
+  "betti": [
+   3,
+   6,
+   10,
+   16,
+   28,
+   52,
+   96
+  ],
+  "bounded": false,
+  "echo_free": false,
+  "agree": true
+ },
+ {
+  "n": 7,
+  "k": 2,
+  "betti": [
+   2,
+   4,
+   8,
+   16,
+   32,
+   64,
+   128
+  ],
+  "bounded": false,
+  "echo_free": false,
+  "agree": true
+ },
+ {
+  "n": 12,
+  "k": 2,
+  "betti": [
+   2,
+   3,
+   5,
+   10,
+   19,
+   38,
+   75
+  ],
+  "bounded": false,
+  "echo_free": false,
+  "agree": true
+ },
+ {
+  "n": 9,
+  "k": 3,
+  "betti": [
+   3,
+   6,
+   12,
+   24,
+   48,
+   96,
+   192
+  ],
+  "bounded": false,
+  "echo_free": false,
+  "agree": true
+ },
+ {
+  "n": 6,
+  "k": 2,
+  "betti": [
+   2,
+   3,
+   6,
+   12,
+   24,
+   48,
+   96
+  ],
+  "bounded": false,
+  "echo_free": false,
+  "agree": true
+ },
+ {
+  "n": 9,
+  "k": 2,
+  "betti": [
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2
+  ],
+  "bounded": true,
+  "echo_free": false,
+  "agree": false
+ },
+ {
+  "n": 7,
+  "k": 3,
+  "betti": [
+   3,
+   5,
+   7,
+   10,
+   15,
+   23,
+   36
+  ],
+  "bounded": false,
+  "echo_free": false,
+  "agree": true
+ },
+ {
+  "n": 6,
+  "k": 2,
+  "betti": [
+   2,
+   3,
+   6,
+   12,
+   24,
+   48,
+   96
+  ],
+  "bounded": false,
+  "echo_free": false,
+  "agree": true
+ },
+ {
+  "n": 7,
+  "k": 2,
+  "betti": [
+   2,
+   4,
+   8,
+   16,
+   32,
+   64,
+   128
+  ],
+  "bounded": false,
+  "echo_free": false,
+  "agree": true
+ },
+ {
+  "n": 7,
+  "k": 2,
+  "betti": [
+   2,
+   4,
+   7,
+   12,
+   22,
+   38,
+   67
+  ],
+  "bounded": false,
+  "echo_free": false,
+  "agree": true
+ },
+ {
+  "n": 10,
+  "k": 2,
+  "betti": [
+   2,
+   4,
+   8,
+   15,
+   29,
+   54,
+   104
+  ],
+  "bounded": false,
+  "echo_free": false,
+  "agree": true
+ },
+ {
+  "n": 9,
+  "k": 3,
+  "betti": [
+   3,
+   5,
+   8,
+   11,
+   14,
+   17,
+   20
+  ],
+  "bounded": false,
+  "echo_free": false,
+  "agree": true
+ },
+ {
+  "n": 6,
+  "k": 3,
+  "betti": [
+   3,
+   6,
+   12,
+   24,
+   48,
+   96,
+   192
+  ],
+  "bounded": false,
+  "echo_free": false,
+  "agree": true
+ },
+ {
+  "n": 12,
+  "k": 3,
+  "betti": [
+   3,
+   6,
+   12,
+   24,
+   48,
+   96,
+   192
+  ],
+  "bounded": false,
+  "echo_free": false,
+  "agree": true
+ },
+ {
+  "n": 12,
+  "k": 2,
+  "betti": [
+   2,
+   4,
+   8,
+   16,
+   32,
+   64,
+   128
+  ],
+  "bounded": false,
+  "echo_free": false,
+  "agree": true
+ },
+ {
+  "n": 9,
+  "k": 3,
+  "betti": [
+   3,
+   6,
+   12,
+   24,
+   48,
+   96,
+   192
+  ],
+  "bounded": false,
+  "echo_free": false,
+  "agree": true
+ },
+ {
+  "n": 10,
+  "k": 2,
+  "betti": [
+   2,
+   3,
+   6,
+   12,
+   24,
+   48,
+   96
+  ],
+  "bounded": false,
+  "echo_free": false,
+  "agree": true
+ },
+ {
+  "n": 10,
+  "k": 2,
+  "betti": [
+   2,
+   4,
+   8,
+   16,
+   32,
+   64,
+   128
+  ],
+  "bounded": false,
+  "echo_free": false,
+  "agree": true
+ },
+ {
+  "n": 9,
+  "k": 3,
+  "betti": [
+   3,
+   4,
+   7,
+   14,
+   26,
+   50,
+   94
+  ],
+  "bounded": false,
+  "echo_free": false,
+  "agree": true
+ },
+ {
+  "n": 12,
+  "k": 3,
+  "betti": [
+   3,
+   5,
+   8,
+   15,
+   26,
+   45,
+   79
+  ],
+  "bounded": false,
+  "echo_free": false,
+  "agree": true
+ },
+ {
+  "n": 12,
+  "k": 3,
+  "betti": [
+   3,
+   6,
+   11,
+   19,
+   31,
+   52,
+   90
+  ],
+  "bounded": false,
+  "echo_free": false,
+  "agree": true
+ },
+ {
+  "n": 7,
+  "k": 3,
+  "betti": [
+   3,
+   6,
+   12,
+   24,
+   48,
+   96,
+   192
+  ],
+  "bounded": false,
+  "echo_free": false,
+  "agree": true
+ },
+ {
+  "n": 9,
+  "k": 3,
+  "betti": [
+   3,
+   6,
+   11,
+   20,
+   38,
+   74,
+   146
+  ],
+  "bounded": false,
+  "echo_free": false,
+  "agree": true
+ },
+ {
+  "n": 7,
+  "k": 2,
+  "betti": [
+   2,
+   4,
+   8,
+   16,
+   32,
+   64,
+   128
+  ],
+  "bounded": false,
+  "echo_free": false,
+  "agree": true
+ },
+ {
+  "n": 8,
+  "k": 2,
+  "betti": [
+   2,
+   3,
+   6,
+   10,
+   16,
+   28,
+   52
+  ],
+  "bounded": false,
+  "echo_free": false,
+  "agree": true
+ },
+ {
+  "n": 7,
+  "k": 2,
+  "betti": [
+   2,
+   3,
+   5,
+   8,
+   13,
+   21,
+   34
+  ],
+  "bounded": false,
+  "echo_free": false,
+  "agree": true
+ },
+ {
+  "n": 9,
+  "k": 2,
+  "betti": [
+   2,
+   3,
+   6,
+   12,
+   24,
+   48,
+   96
+  ],
+  "bounded": false,
+  "echo_free": false,
+  "agree": true
+ },
+ {
+  "n": 9,
+  "k": 2,
+  "betti": [
+   2,
+   4,
+   8,
+   16,
+   32,
+   64,
+   128
+  ],
+  "bounded": false,
+  "echo_free": false,
+  "agree": true
+ },
+ {
+  "n": 8,
+  "k": 2,
+  "betti": [
+   2,
+   3,
+   5,
+   7,
+   9,
+   12,
+   17
+  ],
+  "bounded": false,
+  "echo_free": true,
+  "agree": false
+ },
+ {
+  "n": 12,
+  "k": 3,
+  "betti": [
+   3,
+   5,
+   10,
+   20,
+   40,
+   80,
+   160
+  ],
+  "bounded": false,
+  "echo_free": false,
+  "agree": true
+ },
+ {
+  "n": 11,
+  "k": 3,
+  "betti": [
+   3,
+   6,
+   12,
+   22,
+   42,
+   82,
+   162
+  ],
+  "bounded": false,
+  "echo_free": false,
+  "agree": true
+ },
+ {
+  "n": 9,
+  "k": 2,
+  "betti": [
+   2,
+   3,
+   6,
+   12,
+   24,
+   48,
+   96
+  ],
+  "bounded": false,
+  "echo_free": false,
+  "agree": true
+ },
+ {
+  "n": 7,
+  "k": 2,
+  "betti": [
+   2,
+   3,
+   5,
+   7,
+   9,
+   11,
+   13
+  ],
+  "bounded": false,
+  "echo_free": true,
+  "agree": false
+ },
+ {
+  "n": 9,
+  "k": 2,
+  "betti": [
+   2,
+   4,
+   8,
+   16,
+   32,
+   64,
+   128
+  ],
+  "bounded": false,
+  "echo_free": false,
+  "agree": true
+ },
+ {
+  "n": 6,
+  "k": 2,
+  "betti": [
+   2,
+   3,
+   6,
+   12,
+   23,
+   43,
+   80
+  ],
+  "bounded": false,
+  "echo_free": false,
+  "agree": true
+ },
+ {
+  "n": 11,
+  "k": 3,
+  "betti": [
+   3,
+   5,
+   8,
+   13,
+   22,
+   37,
+   66
+  ],
+  "bounded": false,
+  "echo_free": false,
+  "agree": true
+ }
+]

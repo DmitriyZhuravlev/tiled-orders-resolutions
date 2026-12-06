@@ -1,0 +1,30 @@
+{
+ "L1 (4-nb)": {
+  "fields": 25,
+  "points": 4900,
+  "entry_exact": 4900,
+  "pairseed_exact": 4795,
+  "attempts": 25
+ },
+ "8-nb unit": {
+  "fields": 25,
+  "points": 4900,
+  "entry_exact": 4900,
+  "pairseed_exact": 4810,
+  "attempts": 30
+ },
+ "chamfer 3-4": {
+  "fields": 25,
+  "points": 4900,
+  "entry_exact": 4900,
+  "pairseed_exact": 4814,
+  "attempts": 26
+ },
+ "chamfer 5-7": {
+  "fields": 25,
+  "points": 4900,
+  "entry_exact": 4900,
+  "pairseed_exact": 4826,
+  "attempts": 28
+ }
+}

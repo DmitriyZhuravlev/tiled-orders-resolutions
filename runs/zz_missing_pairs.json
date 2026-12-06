@@ -1,0 +1,61 @@
+{
+ "L1 (4-nb)": {
+  "pairs": 359,
+  "missing": 2,
+  "missing_contacts": [
+   1,
+   1
+  ],
+  "missing_only_diagonal": 0,
+  "labelled_only_diagonal": 0,
+  "labelled_contacts_le2": 23,
+  "labelled": 357
+ },
+ "8-nb unit": {
+  "pairs": 280,
+  "missing": 4,
+  "missing_contacts": [
+   1,
+   1,
+   6,
+   1
+  ],
+  "missing_only_diagonal": 1,
+  "labelled_only_diagonal": 1,
+  "labelled_contacts_le2": 3,
+  "labelled": 276
+ },
+ "chamfer 3-4": {
+  "pairs": 324,
+  "missing": 6,
+  "missing_contacts": [
+   1,
+   1,
+   1,
+   1,
+   2,
+   1
+  ],
+  "missing_only_diagonal": 3,
+  "labelled_only_diagonal": 4,
+  "labelled_contacts_le2": 10,
+  "labelled": 318
+ },
+ "chamfer 5-7": {
+  "pairs": 352,
+  "missing": 7,
+  "missing_contacts": [
+   1,
+   1,
+   2,
+   2,
+   1,
+   3,
+   3
+  ],
+  "missing_only_diagonal": 3,
+  "labelled_only_diagonal": 1,
+  "labelled_contacts_le2": 6,
+  "labelled": 345
+ }
+}

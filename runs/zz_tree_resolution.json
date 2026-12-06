@@ -1,0 +1,1137 @@
+[
+ {
+  "n": 11,
+  "k": 3,
+  "b1": 0,
+  "b2": 2,
+  "betti": [
+   3,
+   4,
+   4,
+   4,
+   4,
+   4
+  ],
+  "pred": [
+   3,
+   4,
+   4,
+   4,
+   4,
+   4
+  ],
+  "finite": false,
+  "match": true,
+  "delaunay_edges": 2
+ },
+ {
+  "n": 7,
+  "k": 3,
+  "b1": 0,
+  "b2": 2,
+  "betti": [
+   3,
+   4,
+   4,
+   4,
+   4,
+   4
+  ],
+  "pred": [
+   3,
+   4,
+   4,
+   4,
+   4,
+   4
+  ],
+  "finite": false,
+  "match": true,
+  "delaunay_edges": 2
+ },
+ {
+  "n": 7,
+  "k": 4,
+  "b1": 1,
+  "b2": 2,
+  "betti": [
+   4,
+   5,
+   4,
+   4,
+   4,
+   4
+  ],
+  "pred": [
+   4,
+   5,
+   4,
+   4,
+   4,
+   4
+  ],
+  "finite": false,
+  "match": true,
+  "delaunay_edges": 3
+ },
+ {
+  "n": 9,
+  "k": 3,
+  "b1": 0,
+  "b2": 2,
+  "betti": [
+   3,
+   4,
+   4,
+   4,
+   4,
+   4
+  ],
+  "pred": [
+   3,
+   4,
+   4,
+   4,
+   4,
+   4
+  ],
+  "finite": false,
+  "match": true,
+  "delaunay_edges": 2
+ },
+ {
+  "n": 11,
+  "k": 2,
+  "b1": 0,
+  "b2": 1,
+  "betti": [
+   2,
+   2,
+   2,
+   2,
+   2,
+   2
+  ],
+  "pred": [
+   2,
+   2,
+   2,
+   2,
+   2,
+   2
+  ],
+  "finite": false,
+  "match": true,
+  "delaunay_edges": 1
+ },
+ {
+  "n": 7,
+  "k": 2,
+  "b1": 0,
+  "b2": 1,
+  "betti": [
+   2,
+   2,
+   2,
+   2,
+   2,
+   2
+  ],
+  "pred": [
+   2,
+   2,
+   2,
+   2,
+   2,
+   2
+  ],
+  "finite": false,
+  "match": true,
+  "delaunay_edges": 1
+ },
+ {
+  "n": 11,
+  "k": 3,
+  "b1": 1,
+  "b2": 1,
+  "betti": [
+   3,
+   3,
+   2,
+   2,
+   2,
+   2
+  ],
+  "pred": [
+   3,
+   3,
+   2,
+   2,
+   2,
+   2
+  ],
+  "finite": false,
+  "match": true,
+  "delaunay_edges": 2
+ },
+ {
+  "n": 12,
+  "k": 4,
+  "b1": 0,
+  "b2": 3,
+  "betti": [
+   4,
+   6,
+   6,
+   6,
+   6,
+   6
+  ],
+  "pred": [
+   4,
+   6,
+   6,
+   6,
+   6,
+   6
+  ],
+  "finite": false,
+  "match": true,
+  "delaunay_edges": 3
+ },
+ {
+  "n": 10,
+  "k": 3,
+  "b1": 0,
+  "b2": 2,
+  "betti": [
+   3,
+   4,
+   4,
+   4,
+   4,
+   4
+  ],
+  "pred": [
+   3,
+   4,
+   4,
+   4,
+   4,
+   4
+  ],
+  "finite": false,
+  "match": true,
+  "delaunay_edges": 2
+ },
+ {
+  "n": 10,
+  "k": 4,
+  "b1": 0,
+  "b2": 3,
+  "betti": [
+   4,
+   6,
+   6,
+   6,
+   6,
+   6
+  ],
+  "pred": [
+   4,
+   6,
+   6,
+   6,
+   6,
+   6
+  ],
+  "finite": false,
+  "match": true,
+  "delaunay_edges": 3
+ },
+ {
+  "n": 9,
+  "k": 2,
+  "b1": 1,
+  "b2": 0,
+  "betti": [
+   2,
+   1
+  ],
+  "pred": [
+   2,
+   1
+  ],
+  "finite": true,
+  "match": true,
+  "delaunay_edges": 1
+ },
+ {
+  "n": 9,
+  "k": 2,
+  "b1": 0,
+  "b2": 1,
+  "betti": [
+   2,
+   2,
+   2,
+   2,
+   2,
+   2
+  ],
+  "pred": [
+   2,
+   2,
+   2,
+   2,
+   2,
+   2
+  ],
+  "finite": false,
+  "match": true,
+  "delaunay_edges": 1
+ },
+ {
+  "n": 11,
+  "k": 3,
+  "b1": 1,
+  "b2": 1,
+  "betti": [
+   3,
+   3,
+   2,
+   2,
+   2,
+   2
+  ],
+  "pred": [
+   3,
+   3,
+   2,
+   2,
+   2,
+   2
+  ],
+  "finite": false,
+  "match": true,
+  "delaunay_edges": 2
+ },
+ {
+  "n": 10,
+  "k": 2,
+  "b1": 1,
+  "b2": 0,
+  "betti": [
+   2,
+   1
+  ],
+  "pred": [
+   2,
+   1
+  ],
+  "finite": true,
+  "match": true,
+  "delaunay_edges": 1
+ },
+ {
+  "n": 12,
+  "k": 2,
+  "b1": 0,
+  "b2": 1,
+  "betti": [
+   2,
+   2,
+   2,
+   2,
+   2,
+   2
+  ],
+  "pred": [
+   2,
+   2,
+   2,
+   2,
+   2,
+   2
+  ],
+  "finite": false,
+  "match": true,
+  "delaunay_edges": 1
+ },
+ {
+  "n": 7,
+  "k": 4,
+  "b1": 0,
+  "b2": 3,
+  "betti": [
+   4,
+   6,
+   6,
+   6,
+   6,
+   6
+  ],
+  "pred": [
+   4,
+   6,
+   6,
+   6,
+   6,
+   6
+  ],
+  "finite": false,
+  "match": true,
+  "delaunay_edges": 3
+ },
+ {
+  "n": 8,
+  "k": 2,
+  "b1": 0,
+  "b2": 1,
+  "betti": [
+   2,
+   2,
+   2,
+   2,
+   2,
+   2
+  ],
+  "pred": [
+   2,
+   2,
+   2,
+   2,
+   2,
+   2
+  ],
+  "finite": false,
+  "match": true,
+  "delaunay_edges": 1
+ },
+ {
+  "n": 10,
+  "k": 3,
+  "b1": 0,
+  "b2": 2,
+  "betti": [
+   3,
+   4,
+   4,
+   4,
+   4,
+   4
+  ],
+  "pred": [
+   3,
+   4,
+   4,
+   4,
+   4,
+   4
+  ],
+  "finite": false,
+  "match": true,
+  "delaunay_edges": 2
+ },
+ {
+  "n": 8,
+  "k": 3,
+  "b1": 0,
+  "b2": 2,
+  "betti": [
+   3,
+   4,
+   4,
+   4,
+   4,
+   4
+  ],
+  "pred": [
+   3,
+   4,
+   4,
+   4,
+   4,
+   4
+  ],
+  "finite": false,
+  "match": true,
+  "delaunay_edges": 2
+ },
+ {
+  "n": 7,
+  "k": 3,
+  "b1": 0,
+  "b2": 2,
+  "betti": [
+   3,
+   4,
+   4,
+   4,
+   4,
+   4
+  ],
+  "pred": [
+   3,
+   4,
+   4,
+   4,
+   4,
+   4
+  ],
+  "finite": false,
+  "match": true,
+  "delaunay_edges": 2
+ },
+ {
+  "n": 12,
+  "k": 2,
+  "b1": 0,
+  "b2": 1,
+  "betti": [
+   2,
+   2,
+   2,
+   2,
+   2,
+   2
+  ],
+  "pred": [
+   2,
+   2,
+   2,
+   2,
+   2,
+   2
+  ],
+  "finite": false,
+  "match": true,
+  "delaunay_edges": 1
+ },
+ {
+  "n": 7,
+  "k": 2,
+  "b1": 0,
+  "b2": 1,
+  "betti": [
+   2,
+   2,
+   2,
+   2,
+   2,
+   2
+  ],
+  "pred": [
+   2,
+   2,
+   2,
+   2,
+   2,
+   2
+  ],
+  "finite": false,
+  "match": true,
+  "delaunay_edges": 1
+ },
+ {
+  "n": 8,
+  "k": 2,
+  "b1": 0,
+  "b2": 1,
+  "betti": [
+   2,
+   2,
+   2,
+   2,
+   2,
+   2
+  ],
+  "pred": [
+   2,
+   2,
+   2,
+   2,
+   2,
+   2
+  ],
+  "finite": false,
+  "match": true,
+  "delaunay_edges": 1
+ },
+ {
+  "n": 10,
+  "k": 2,
+  "b1": 1,
+  "b2": 0,
+  "betti": [
+   2,
+   1
+  ],
+  "pred": [
+   2,
+   1
+  ],
+  "finite": true,
+  "match": true,
+  "delaunay_edges": 1
+ },
+ {
+  "n": 9,
+  "k": 3,
+  "b1": 0,
+  "b2": 2,
+  "betti": [
+   3,
+   4,
+   4,
+   4,
+   4,
+   4
+  ],
+  "pred": [
+   3,
+   4,
+   4,
+   4,
+   4,
+   4
+  ],
+  "finite": false,
+  "match": true,
+  "delaunay_edges": 2
+ },
+ {
+  "n": 12,
+  "k": 3,
+  "b1": 0,
+  "b2": 2,
+  "betti": [
+   3,
+   4,
+   4,
+   4,
+   4,
+   4
+  ],
+  "pred": [
+   3,
+   4,
+   4,
+   4,
+   4,
+   4
+  ],
+  "finite": false,
+  "match": true,
+  "delaunay_edges": 2
+ },
+ {
+  "n": 7,
+  "k": 2,
+  "b1": 0,
+  "b2": 1,
+  "betti": [
+   2,
+   2,
+   2,
+   2,
+   2,
+   2
+  ],
+  "pred": [
+   2,
+   2,
+   2,
+   2,
+   2,
+   2
+  ],
+  "finite": false,
+  "match": true,
+  "delaunay_edges": 1
+ },
+ {
+  "n": 8,
+  "k": 4,
+  "b1": 0,
+  "b2": 3,
+  "betti": [
+   4,
+   6,
+   6,
+   6,
+   6,
+   6
+  ],
+  "pred": [
+   4,
+   6,
+   6,
+   6,
+   6,
+   6
+  ],
+  "finite": false,
+  "match": true,
+  "delaunay_edges": 3
+ },
+ {
+  "n": 8,
+  "k": 3,
+  "b1": 0,
+  "b2": 2,
+  "betti": [
+   3,
+   4,
+   4,
+   4,
+   4,
+   4
+  ],
+  "pred": [
+   3,
+   4,
+   4,
+   4,
+   4,
+   4
+  ],
+  "finite": false,
+  "match": true,
+  "delaunay_edges": 2
+ },
+ {
+  "n": 11,
+  "k": 2,
+  "b1": 0,
+  "b2": 1,
+  "betti": [
+   2,
+   2,
+   2,
+   2,
+   2,
+   2
+  ],
+  "pred": [
+   2,
+   2,
+   2,
+   2,
+   2,
+   2
+  ],
+  "finite": false,
+  "match": true,
+  "delaunay_edges": 1
+ },
+ {
+  "n": 8,
+  "k": 3,
+  "b1": 0,
+  "b2": 2,
+  "betti": [
+   3,
+   4,
+   4,
+   4,
+   4,
+   4
+  ],
+  "pred": [
+   3,
+   4,
+   4,
+   4,
+   4,
+   4
+  ],
+  "finite": false,
+  "match": true,
+  "delaunay_edges": 2
+ },
+ {
+  "n": 7,
+  "k": 3,
+  "b1": 1,
+  "b2": 1,
+  "betti": [
+   3,
+   3,
+   2,
+   2,
+   2,
+   2
+  ],
+  "pred": [
+   3,
+   3,
+   2,
+   2,
+   2,
+   2
+  ],
+  "finite": false,
+  "match": true,
+  "delaunay_edges": 2
+ },
+ {
+  "n": 10,
+  "k": 4,
+  "b1": 2,
+  "b2": 1,
+  "betti": [
+   4,
+   4,
+   2,
+   2,
+   2,
+   2
+  ],
+  "pred": [
+   4,
+   4,
+   2,
+   2,
+   2,
+   2
+  ],
+  "finite": false,
+  "match": true,
+  "delaunay_edges": 3
+ },
+ {
+  "n": 8,
+  "k": 3,
+  "b1": 1,
+  "b2": 2,
+  "betti": [
+   3,
+   3,
+   2,
+   2,
+   2,
+   2
+  ],
+  "pred": [
+   3,
+   5,
+   4,
+   4,
+   4,
+   4
+  ],
+  "finite": false,
+  "match": false,
+  "delaunay_edges": 3
+ },
+ {
+  "n": 10,
+  "k": 3,
+  "b1": 1,
+  "b2": 1,
+  "betti": [
+   3,
+   3,
+   2,
+   2,
+   2,
+   2
+  ],
+  "pred": [
+   3,
+   3,
+   2,
+   2,
+   2,
+   2
+  ],
+  "finite": false,
+  "match": true,
+  "delaunay_edges": 2
+ },
+ {
+  "n": 11,
+  "k": 2,
+  "b1": 1,
+  "b2": 0,
+  "betti": [
+   2,
+   1
+  ],
+  "pred": [
+   2,
+   1
+  ],
+  "finite": true,
+  "match": true,
+  "delaunay_edges": 1
+ },
+ {
+  "n": 10,
+  "k": 2,
+  "b1": 0,
+  "b2": 1,
+  "betti": [
+   2,
+   2,
+   2,
+   2,
+   2,
+   2
+  ],
+  "pred": [
+   2,
+   2,
+   2,
+   2,
+   2,
+   2
+  ],
+  "finite": false,
+  "match": true,
+  "delaunay_edges": 1
+ },
+ {
+  "n": 10,
+  "k": 4,
+  "b1": 1,
+  "b2": 2,
+  "betti": [
+   4,
+   5,
+   4,
+   4,
+   4,
+   4
+  ],
+  "pred": [
+   4,
+   5,
+   4,
+   4,
+   4,
+   4
+  ],
+  "finite": false,
+  "match": true,
+  "delaunay_edges": 3
+ },
+ {
+  "n": 8,
+  "k": 2,
+  "b1": 0,
+  "b2": 1,
+  "betti": [
+   2,
+   2,
+   2,
+   2,
+   2,
+   2
+  ],
+  "pred": [
+   2,
+   2,
+   2,
+   2,
+   2,
+   2
+  ],
+  "finite": false,
+  "match": true,
+  "delaunay_edges": 1
+ },
+ {
+  "n": 7,
+  "k": 2,
+  "b1": 0,
+  "b2": 1,
+  "betti": [
+   2,
+   2,
+   2,
+   2,
+   2,
+   2
+  ],
+  "pred": [
+   2,
+   2,
+   2,
+   2,
+   2,
+   2
+  ],
+  "finite": false,
+  "match": true,
+  "delaunay_edges": 1
+ },
+ {
+  "n": 9,
+  "k": 3,
+  "b1": 0,
+  "b2": 2,
+  "betti": [
+   3,
+   4,
+   4,
+   4,
+   4,
+   4
+  ],
+  "pred": [
+   3,
+   4,
+   4,
+   4,
+   4,
+   4
+  ],
+  "finite": false,
+  "match": true,
+  "delaunay_edges": 2
+ },
+ {
+  "n": 8,
+  "k": 3,
+  "b1": 0,
+  "b2": 2,
+  "betti": [
+   3,
+   4,
+   4,
+   4,
+   4,
+   4
+  ],
+  "pred": [
+   3,
+   4,
+   4,
+   4,
+   4,
+   4
+  ],
+  "finite": false,
+  "match": true,
+  "delaunay_edges": 2
+ },
+ {
+  "n": 7,
+  "k": 2,
+  "b1": 1,
+  "b2": 0,
+  "betti": [
+   2,
+   1
+  ],
+  "pred": [
+   2,
+   1
+  ],
+  "finite": true,
+  "match": true,
+  "delaunay_edges": 1
+ },
+ {
+  "n": 9,
+  "k": 3,
+  "b1": 0,
+  "b2": 2,
+  "betti": [
+   3,
+   4,
+   4,
+   4,
+   4,
+   4
+  ],
+  "pred": [
+   3,
+   4,
+   4,
+   4,
+   4,
+   4
+  ],
+  "finite": false,
+  "match": true,
+  "delaunay_edges": 2
+ },
+ {
+  "n": 12,
+  "k": 3,
+  "b1": 0,
+  "b2": 2,
+  "betti": [
+   3,
+   4,
+   4,
+   4,
+   4,
+   4
+  ],
+  "pred": [
+   3,
+   4,
+   4,
+   4,
+   4,
+   4
+  ],
+  "finite": false,
+  "match": true,
+  "delaunay_edges": 2
+ },
+ {
+  "n": 7,
+  "k": 3,
+  "b1": 0,
+  "b2": 2,
+  "betti": [
+   3,
+   4,
+   4,
+   4,
+   4,
+   4
+  ],
+  "pred": [
+   3,
+   4,
+   4,
+   4,
+   4,
+   4
+  ],
+  "finite": false,
+  "match": true,
+  "delaunay_edges": 2
+ },
+ {
+  "n": 12,
+  "k": 3,
+  "b1": 1,
+  "b2": 1,
+  "betti": [
+   3,
+   3,
+   2,
+   2,
+   2,
+   2
+  ],
+  "pred": [
+   3,
+   3,
+   2,
+   2,
+   2,
+   2
+  ],
+  "finite": false,
+  "match": true,
+  "delaunay_edges": 2
+ }
+]

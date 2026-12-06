@@ -1,0 +1,402 @@
+[
+ {
+  "kind": "path",
+  "size": 10,
+  "metric": null,
+  "k": 3,
+  "betti_exact": [
+   3,
+   4,
+   4
+  ],
+  "beta1_formula": 4,
+  "beta2_formula": 4,
+  "match1": true,
+  "match2": true,
+  "sec": 0.0
+ },
+ {
+  "kind": "path",
+  "size": 10,
+  "metric": null,
+  "k": 3,
+  "betti_exact": [
+   3,
+   4,
+   4
+  ],
+  "beta1_formula": 4,
+  "beta2_formula": 4,
+  "match1": true,
+  "match2": true,
+  "sec": 0.0
+ },
+ {
+  "kind": "path",
+  "size": 10,
+  "metric": null,
+  "k": 3,
+  "betti_exact": [
+   3,
+   4,
+   4
+  ],
+  "beta1_formula": 4,
+  "beta2_formula": 4,
+  "match1": true,
+  "match2": true,
+  "sec": 0.0
+ },
+ {
+  "kind": "path",
+  "size": 10,
+  "metric": null,
+  "k": 2,
+  "betti_exact": [
+   2,
+   2,
+   2
+  ],
+  "beta1_formula": 2,
+  "beta2_formula": 2,
+  "match1": true,
+  "match2": true,
+  "sec": 0.0
+ },
+ {
+  "kind": "path",
+  "size": 10,
+  "metric": null,
+  "k": 4,
+  "betti_exact": [
+   4,
+   6,
+   6
+  ],
+  "beta1_formula": 6,
+  "beta2_formula": 6,
+  "match1": true,
+  "match2": true,
+  "sec": 0.1
+ },
+ {
+  "kind": "path",
+  "size": 10,
+  "metric": null,
+  "k": 4,
+  "betti_exact": [
+   4,
+   6,
+   6
+  ],
+  "beta1_formula": 6,
+  "beta2_formula": 6,
+  "match1": true,
+  "match2": true,
+  "sec": 0.1
+ },
+ {
+  "kind": "grid",
+  "size": 4,
+  "metric": [
+   3,
+   4
+  ],
+  "k": 3,
+  "betti_exact": [
+   3,
+   13,
+   67
+  ],
+  "beta1_formula": 13,
+  "beta2_formula": 67,
+  "match1": true,
+  "match2": true,
+  "sec": 2.6
+ },
+ {
+  "kind": "grid",
+  "size": 4,
+  "metric": [
+   3,
+   4
+  ],
+  "k": 2,
+  "betti_exact": [
+   2,
+   6,
+   29
+  ],
+  "beta1_formula": 6,
+  "beta2_formula": 29,
+  "match1": true,
+  "match2": true,
+  "sec": 0.5
+ },
+ {
+  "kind": "grid",
+  "size": 4,
+  "metric": [
+   3,
+   4
+  ],
+  "k": 4,
+  "betti_exact": [
+   4,
+   18,
+   91
+  ],
+  "beta1_formula": 18,
+  "beta2_formula": 91,
+  "match1": true,
+  "match2": true,
+  "sec": 5.3
+ },
+ {
+  "kind": "grid",
+  "size": 4,
+  "metric": [
+   3,
+   4
+  ],
+  "k": 2,
+  "betti_exact": [
+   2,
+   6,
+   32
+  ],
+  "beta1_formula": 6,
+  "beta2_formula": 32,
+  "match1": true,
+  "match2": true,
+  "sec": 0.5
+ },
+ {
+  "kind": "grid",
+  "size": 4,
+  "metric": [
+   3,
+   4
+  ],
+  "k": 2,
+  "betti_exact": [
+   2,
+   6,
+   28
+  ],
+  "beta1_formula": 6,
+  "beta2_formula": 28,
+  "match1": true,
+  "match2": true,
+  "sec": 0.5
+ },
+ {
+  "kind": "grid",
+  "size": 4,
+  "metric": [
+   3,
+   4
+  ],
+  "k": 3,
+  "betti_exact": [
+   3,
+   12,
+   58
+  ],
+  "beta1_formula": 12,
+  "beta2_formula": 58,
+  "match1": true,
+  "match2": true,
+  "sec": 2.1
+ },
+ {
+  "kind": "grid",
+  "size": 5,
+  "metric": [
+   3,
+   4
+  ],
+  "k": 4,
+  "betti_exact": [
+   4,
+   18,
+   92
+  ],
+  "beta1_formula": 18,
+  "beta2_formula": 92,
+  "match1": true,
+  "match2": true,
+  "sec": 14.7
+ },
+ {
+  "kind": "grid",
+  "size": 5,
+  "metric": [
+   3,
+   4
+  ],
+  "k": 3,
+  "betti_exact": [
+   3,
+   14,
+   70
+  ],
+  "beta1_formula": 14,
+  "beta2_formula": 70,
+  "match1": true,
+  "match2": true,
+  "sec": 8.1
+ },
+ {
+  "kind": "grid",
+  "size": 5,
+  "metric": [
+   3,
+   4
+  ],
+  "k": 4,
+  "betti_exact": [
+   4,
+   17,
+   80
+  ],
+  "beta1_formula": 17,
+  "beta2_formula": 80,
+  "match1": true,
+  "match2": true,
+  "sec": 11.4
+ },
+ {
+  "kind": "grid",
+  "size": 5,
+  "metric": [
+   3,
+   4
+  ],
+  "k": 2,
+  "betti_exact": [
+   2,
+   9,
+   50
+  ],
+  "beta1_formula": 9,
+  "beta2_formula": 50,
+  "match1": true,
+  "match2": true,
+  "sec": 3.6
+ },
+ {
+  "kind": "grid",
+  "size": 5,
+  "metric": [
+   3,
+   4
+  ],
+  "k": 3,
+  "betti_exact": [
+   3,
+   13,
+   70
+  ],
+  "beta1_formula": 13,
+  "beta2_formula": 70,
+  "match1": true,
+  "match2": true,
+  "sec": 7.2
+ },
+ {
+  "kind": "grid",
+  "size": 5,
+  "metric": [
+   3,
+   4
+  ],
+  "k": 3,
+  "betti_exact": [
+   3,
+   10,
+   46
+  ],
+  "beta1_formula": 10,
+  "beta2_formula": 46,
+  "match1": true,
+  "match2": true,
+  "sec": 3.3
+ },
+ {
+  "kind": "grid",
+  "size": 5,
+  "metric": [
+   1,
+   1
+  ],
+  "k": 3,
+  "betti_exact": [
+   3,
+   10,
+   50
+  ],
+  "beta1_formula": 10,
+  "beta2_formula": 50,
+  "match1": true,
+  "match2": true,
+  "sec": 3.2
+ },
+ {
+  "kind": "grid",
+  "size": 5,
+  "metric": [
+   1,
+   1
+  ],
+  "k": 4,
+  "betti_exact": [
+   4,
+   14,
+   70
+  ],
+  "beta1_formula": 14,
+  "beta2_formula": 70,
+  "match1": true,
+  "match2": true,
+  "sec": 5.7
+ },
+ {
+  "kind": "grid",
+  "size": 5,
+  "metric": [
+   1,
+   1
+  ],
+  "k": 4,
+  "betti_exact": [
+   4,
+   18,
+   94
+  ],
+  "beta1_formula": 18,
+  "beta2_formula": 94,
+  "match1": true,
+  "match2": true,
+  "sec": 12.1
+ },
+ {
+  "kind": "grid",
+  "size": 5,
+  "metric": [
+   1,
+   1
+  ],
+  "k": 4,
+  "betti_exact": [
+   4,
+   18,
+   92
+  ],
+  "beta1_formula": 18,
+  "beta2_formula": 92,
+  "match1": true,
+  "match2": true,
+  "sec": 12.6
+ }
+]
