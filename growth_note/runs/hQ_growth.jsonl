@@ -1,0 +1,13 @@
+{"graph": "Q4^--(1)", "vertex": 0, "degree": 3, "beta_radP": [4, 9, 16, 25, 36, 49, 64, 81], "sec": 2}
+{"graph": "Q4^--(1)", "vertex": 2, "degree": 4, "beta_radP": [5, 12, 21, 32, 45, 60, 77, 96], "sec": 3}
+{"graph": "Q4^--(1)", "vertex": 6, "degree": 3, "beta_radP": [4, 9, 15, 21, 27, 33, 39, 45], "sec": 1}
+{"graph": "Q4^--(1)", "vertex": 7, "degree": 3, "beta_radP": [4, 9, 16, 25, 36, 49, 64, 81], "sec": 2}
+{"graph": "Q4^-*", "vertex": 0, "degree": 3, "beta_radP": [4, 9, 16, 25, 36, 49, 64, 81], "sec": 3}
+{"graph": "Q4^-*", "vertex": 1, "degree": 4, "beta_radP": [5, 13, 25, 41, 61, 85, 113, 145], "sec": 12}
+{"graph": "Q4^-*", "vertex": 8, "degree": 3, "beta_radP": [4, 9, 16, 25, 36, 49, 64, 81], "sec": 2}
+{"graph": "Q4^--(2)", "vertex": 0, "degree": 3, "beta_radP": [4, 9, 16, 25, 36, 49, 64, 81], "sec": 1}
+{"graph": "Q4^--(2)", "vertex": 2, "degree": 4, "beta_radP": [5, 12, 21, 31, 42, 55, 69, 83], "sec": 2}
+{"graph": "Q4^--(2)", "vertex": 5, "degree": 3, "beta_radP": [4, 9, 15, 22, 31, 41, 51, 63], "sec": 1}
+{"graph": "Q4^--(2)", "vertex": 9, "degree": 2, "beta_radP": [3, 6, 11, 17, 23, 31, 44, 61], "sec": 1}
+{"graph": "Q4^--(1)", "module": "M(0)", "beta": [13, 42, 84, 138, 204, 282], "sec": 80}
+{"graph": "Q4^-*", "module": "M(0)", "beta": [14, 48, 102, 176, 270, 384], "sec": 292}

@@ -1,0 +1,73 @@
+[
+ {
+  "graph": "Q4^-*",
+  "n": 14,
+  "degree": 54,
+  "zero_in_disc": false,
+  "min_noncyclotomic_zero": null,
+  "noncyclotomic": [],
+  "sec": 0
+ },
+ {
+  "graph": "Q5^-*",
+  "n": 30,
+  "degree": 148,
+  "zero_in_disc": false,
+  "min_noncyclotomic_zero": null,
+  "noncyclotomic": [],
+  "sec": 2
+ },
+ {
+  "graph": "Q5^--(1)",
+  "n": 29,
+  "degree": 140,
+  "zero_in_disc": false,
+  "min_noncyclotomic_zero": null,
+  "noncyclotomic": [],
+  "sec": 2
+ },
+ {
+  "graph": "Q5^--(2)",
+  "n": 28,
+  "degree": 134,
+  "zero_in_disc": true,
+  "min_noncyclotomic_zero": 0.88023,
+  "noncyclotomic": [
+   "q**8 - q**6 - q**4 - q**2 - 1"
+  ],
+  "sec": 2
+ },
+ {
+  "graph": "Q5^--(3)",
+  "n": 27,
+  "degree": 126,
+  "zero_in_disc": true,
+  "min_noncyclotomic_zero": 0.831356,
+  "noncyclotomic": [
+   "2*q**8 - q**6 - q**4 - q**2 - 1"
+  ],
+  "sec": 1
+ },
+ {
+  "graph": "Q5^--(4)",
+  "n": 26,
+  "degree": 118,
+  "zero_in_disc": true,
+  "min_noncyclotomic_zero": 0.80063,
+  "noncyclotomic": [
+   "3*q**8 - q**6 - q**4 - q**2 - 1"
+  ],
+  "sec": 1
+ },
+ {
+  "graph": "Q5^--(5)",
+  "n": 25,
+  "degree": 110,
+  "zero_in_disc": true,
+  "min_noncyclotomic_zero": 0.778351,
+  "noncyclotomic": [
+   "4*q**6 + 3*q**4 + 2*q**2 + 1"
+  ],
+  "sec": 1
+ }
+]

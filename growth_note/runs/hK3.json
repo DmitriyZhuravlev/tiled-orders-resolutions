@@ -1,0 +1,3312 @@
+{
+ "agree": 114,
+ "total": 127,
+ "graphs": {
+  "C4": [
+   {
+    "lattice": "radP0",
+    "alpha": [
+     0,
+     0,
+     1,
+     0
+    ],
+    "beta": [
+     3,
+     5,
+     7,
+     9,
+     11,
+     13,
+     15,
+     17
+    ],
+    "rho": 1.0,
+    "pole_inside": false,
+    "max_order_on_circle": 2,
+    "predicted": "poly1",
+    "observed": "poly1",
+    "agree": true
+   },
+   {
+    "lattice": "radP1",
+    "alpha": [
+     0,
+     0,
+     0,
+     1
+    ],
+    "beta": [
+     3,
+     5,
+     7,
+     9,
+     11,
+     13,
+     15,
+     17
+    ],
+    "rho": 1.0,
+    "pole_inside": false,
+    "max_order_on_circle": 2,
+    "predicted": "poly1",
+    "observed": "poly1",
+    "agree": true
+   },
+   {
+    "lattice": "radP2",
+    "alpha": [
+     1,
+     0,
+     0,
+     0
+    ],
+    "beta": [
+     3,
+     5,
+     7,
+     9,
+     11,
+     13,
+     15,
+     17
+    ],
+    "rho": 1.0,
+    "pole_inside": false,
+    "max_order_on_circle": 2,
+    "predicted": "poly1",
+    "observed": "poly1",
+    "agree": true
+   },
+   {
+    "lattice": "radP3",
+    "alpha": [
+     0,
+     1,
+     0,
+     0
+    ],
+    "beta": [
+     3,
+     5,
+     7,
+     9,
+     11,
+     13,
+     15,
+     17
+    ],
+    "rho": 1.0,
+    "pole_inside": false,
+    "max_order_on_circle": 2,
+    "predicted": "poly1",
+    "observed": "poly1",
+    "agree": true
+   },
+   {
+    "lattice": "rand3-2-0-1",
+    "alpha": [
+     1,
+     1,
+     0,
+     0
+    ],
+    "beta": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "rho": 1.0,
+    "pole_inside": false,
+    "max_order_on_circle": 1,
+    "predicted": "poly0",
+    "observed": "poly0",
+    "agree": true
+   },
+   {
+    "lattice": "rand0-3-1-2",
+    "alpha": [
+     1,
+     0,
+     1,
+     2
+    ],
+    "beta": [
+     1,
+     0
+    ],
+    "rho": Infinity,
+    "pole_inside": false,
+    "max_order_on_circle": 0,
+    "predicted": "finite",
+    "observed": "finite",
+    "agree": true
+   },
+   {
+    "lattice": "rand3-1-0-2",
+    "alpha": [
+     0,
+     1,
+     0,
+     1
+    ],
+    "beta": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "rho": 1.0,
+    "pole_inside": false,
+    "max_order_on_circle": 1,
+    "predicted": "poly0",
+    "observed": "poly0",
+    "agree": true
+   },
+   {
+    "lattice": "rand2-3",
+    "alpha": [
+     2,
+     1,
+     0,
+     1
+    ],
+    "beta": [
+     1,
+     0
+    ],
+    "rho": Infinity,
+    "pole_inside": false,
+    "max_order_on_circle": 0,
+    "predicted": "finite",
+    "observed": "finite",
+    "agree": true
+   },
+   {
+    "lattice": "rand1-0-2-3",
+    "alpha": [
+     1,
+     1,
+     0,
+     1
+    ],
+    "beta": [
+     2,
+     3,
+     5,
+     7,
+     9,
+     11,
+     13,
+     15
+    ],
+    "rho": 1.0,
+    "pole_inside": false,
+    "max_order_on_circle": 2,
+    "predicted": "poly1",
+    "observed": "poly1",
+    "agree": true
+   },
+   {
+    "lattice": "rand3-2-1-0",
+    "alpha": [
+     0,
+     1,
+     1,
+     1
+    ],
+    "beta": [
+     2,
+     3,
+     5,
+     7,
+     9,
+     11,
+     13,
+     15
+    ],
+    "rho": 1.0,
+    "pole_inside": false,
+    "max_order_on_circle": 2,
+    "predicted": "poly1",
+    "observed": "poly1",
+    "agree": true
+   },
+   {
+    "lattice": "rand0-1",
+    "alpha": [
+     0,
+     1,
+     2,
+     1
+    ],
+    "beta": [
+     1,
+     0
+    ],
+    "rho": Infinity,
+    "pole_inside": false,
+    "max_order_on_circle": 0,
+    "predicted": "finite",
+    "observed": "finite",
+    "agree": true
+   },
+   {
+    "lattice": "rand0-3",
+    "alpha": [
+     0,
+     1,
+     1,
+     0
+    ],
+    "beta": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "rho": 1.0,
+    "pole_inside": false,
+    "max_order_on_circle": 1,
+    "predicted": "poly0",
+    "observed": "poly0",
+    "agree": true
+   },
+   {
+    "lattice": "rand3-1",
+    "alpha": [
+     1,
+     0,
+     1,
+     1
+    ],
+    "beta": [
+     2,
+     3,
+     5,
+     7,
+     9,
+     11,
+     13,
+     15
+    ],
+    "rho": 1.0,
+    "pole_inside": false,
+    "max_order_on_circle": 2,
+    "predicted": "poly1",
+    "observed": "poly1",
+    "agree": true
+   },
+   {
+    "lattice": "rand1-3",
+    "alpha": [
+     1,
+     0,
+     1,
+     0
+    ],
+    "beta": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "rho": 1.0,
+    "pole_inside": false,
+    "max_order_on_circle": 1,
+    "predicted": "poly0",
+    "observed": "poly0",
+    "agree": true
+   }
+  ],
+  "C6": [
+   {
+    "lattice": "radP0",
+    "alpha": [
+     0,
+     0,
+     1,
+     2,
+     1,
+     0
+    ],
+    "beta": [
+     3,
+     5,
+     7,
+     9,
+     11,
+     13,
+     15,
+     17
+    ],
+    "rho": 1.0,
+    "pole_inside": false,
+    "max_order_on_circle": 2,
+    "predicted": "poly1",
+    "observed": "poly1",
+    "agree": true
+   },
+   {
+    "lattice": "radP1",
+    "alpha": [
+     0,
+     0,
+     0,
+     1,
+     2,
+     1
+    ],
+    "beta": [
+     3,
+     5,
+     7,
+     9,
+     11,
+     13,
+     15,
+     17
+    ],
+    "rho": 1.0,
+    "pole_inside": false,
+    "max_order_on_circle": 2,
+    "predicted": "poly1",
+    "observed": "poly1",
+    "agree": true
+   },
+   {
+    "lattice": "radP2",
+    "alpha": [
+     1,
+     0,
+     0,
+     0,
+     1,
+     2
+    ],
+    "beta": [
+     3,
+     5,
+     7,
+     9,
+     11,
+     13,
+     15,
+     17
+    ],
+    "rho": 1.0,
+    "pole_inside": false,
+    "max_order_on_circle": 2,
+    "predicted": "poly1",
+    "observed": "poly1",
+    "agree": true
+   },
+   {
+    "lattice": "radP3",
+    "alpha": [
+     2,
+     1,
+     0,
+     0,
+     0,
+     1
+    ],
+    "beta": [
+     3,
+     5,
+     7,
+     9,
+     11,
+     13,
+     15,
+     17
+    ],
+    "rho": 1.0,
+    "pole_inside": false,
+    "max_order_on_circle": 2,
+    "predicted": "poly1",
+    "observed": "poly1",
+    "agree": true
+   },
+   {
+    "lattice": "radP4",
+    "alpha": [
+     1,
+     2,
+     1,
+     0,
+     0,
+     0
+    ],
+    "beta": [
+     3,
+     5,
+     7,
+     9,
+     11,
+     13,
+     15,
+     17
+    ],
+    "rho": 1.0,
+    "pole_inside": false,
+    "max_order_on_circle": 2,
+    "predicted": "poly1",
+    "observed": "poly1",
+    "agree": true
+   },
+   {
+    "lattice": "radP5",
+    "alpha": [
+     0,
+     1,
+     2,
+     1,
+     0,
+     0
+    ],
+    "beta": [
+     3,
+     5,
+     7,
+     9,
+     11,
+     13,
+     15,
+     17
+    ],
+    "rho": 1.0,
+    "pole_inside": false,
+    "max_order_on_circle": 2,
+    "predicted": "poly1",
+    "observed": "poly1",
+    "agree": true
+   },
+   {
+    "lattice": "rand0-3-4",
+    "alpha": [
+     0,
+     1,
+     2,
+     1,
+     1,
+     1
+    ],
+    "beta": [
+     3,
+     5,
+     7,
+     9,
+     11,
+     13,
+     15,
+     17
+    ],
+    "rho": 1.0,
+    "pole_inside": false,
+    "max_order_on_circle": 2,
+    "predicted": "poly1",
+    "observed": "poly1",
+    "agree": true
+   },
+   {
+    "lattice": "rand1-3-0-2",
+    "alpha": [
+     0,
+     1,
+     0,
+     0,
+     1,
+     1
+    ],
+    "beta": [
+     3,
+     5,
+     7,
+     9,
+     11,
+     13,
+     15,
+     17
+    ],
+    "rho": 1.0,
+    "pole_inside": false,
+    "max_order_on_circle": 2,
+    "predicted": "poly1",
+    "observed": "poly1",
+    "agree": true
+   },
+   {
+    "lattice": "rand3-1",
+    "alpha": [
+     2,
+     1,
+     1,
+     0,
+     1,
+     2
+    ],
+    "beta": [
+     2,
+     3,
+     5,
+     7,
+     9,
+     11,
+     13,
+     15
+    ],
+    "rho": 1.0,
+    "pole_inside": false,
+    "max_order_on_circle": 2,
+    "predicted": "poly1",
+    "observed": "poly1",
+    "agree": true
+   },
+   {
+    "lattice": "rand3-4-5",
+    "alpha": [
+     1,
+     2,
+     2,
+     1,
+     1,
+     0
+    ],
+    "beta": [
+     2,
+     3,
+     5,
+     7,
+     9,
+     11,
+     13,
+     15
+    ],
+    "rho": 1.0,
+    "pole_inside": false,
+    "max_order_on_circle": 2,
+    "predicted": "poly1",
+    "observed": "poly1",
+    "agree": true
+   },
+   {
+    "lattice": "rand0-2-5",
+    "alpha": [
+     0,
+     1,
+     2,
+     3,
+     2,
+     1
+    ],
+    "beta": [
+     1,
+     0
+    ],
+    "rho": Infinity,
+    "pole_inside": false,
+    "max_order_on_circle": 0,
+    "predicted": "finite",
+    "observed": "finite",
+    "agree": true
+   },
+   {
+    "lattice": "rand5-4",
+    "alpha": [
+     1,
+     2,
+     3,
+     2,
+     1,
+     0
+    ],
+    "beta": [
+     1,
+     0
+    ],
+    "rho": Infinity,
+    "pole_inside": false,
+    "max_order_on_circle": 0,
+    "predicted": "finite",
+    "observed": "finite",
+    "agree": true
+   },
+   {
+    "lattice": "rand3-4-0-1",
+    "alpha": [
+     0,
+     1,
+     1,
+     0,
+     0,
+     1
+    ],
+    "beta": [
+     3,
+     5,
+     7,
+     9,
+     11,
+     13,
+     15,
+     17
+    ],
+    "rho": 1.0,
+    "pole_inside": false,
+    "max_order_on_circle": 2,
+    "predicted": "poly1",
+    "observed": "poly1",
+    "agree": true
+   },
+   {
+    "lattice": "rand1-5-4",
+    "alpha": [
+     1,
+     2,
+     2,
+     1,
+     0,
+     0
+    ],
+    "beta": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "rho": 1.0,
+    "pole_inside": false,
+    "max_order_on_circle": 1,
+    "predicted": "poly0",
+    "observed": "poly0",
+    "agree": true
+   },
+   {
+    "lattice": "rand2-1-5-0",
+    "alpha": [
+     1,
+     0,
+     0,
+     1,
+     2,
+     1
+    ],
+    "beta": [
+     3,
+     5,
+     7,
+     9,
+     11,
+     13,
+     15,
+     17
+    ],
+    "rho": 1.0,
+    "pole_inside": false,
+    "max_order_on_circle": 2,
+    "predicted": "poly1",
+    "observed": "poly1",
+    "agree": true
+   }
+  ],
+  "C8": [
+   {
+    "lattice": "radP0",
+    "alpha": [
+     0,
+     0,
+     1,
+     2,
+     3,
+     2,
+     1,
+     0
+    ],
+    "beta": [
+     3,
+     5,
+     7,
+     9,
+     11,
+     13,
+     15
+    ],
+    "rho": 0.9999999999999993,
+    "pole_inside": false,
+    "max_order_on_circle": 2,
+    "predicted": "poly1",
+    "observed": "poly1",
+    "agree": true
+   },
+   {
+    "lattice": "radP1",
+    "alpha": [
+     0,
+     0,
+     0,
+     1,
+     2,
+     3,
+     2,
+     1
+    ],
+    "beta": [
+     3,
+     5,
+     7,
+     9,
+     11,
+     13,
+     15
+    ],
+    "rho": 0.9999999999999993,
+    "pole_inside": false,
+    "max_order_on_circle": 2,
+    "predicted": "poly1",
+    "observed": "poly1",
+    "agree": true
+   },
+   {
+    "lattice": "radP2",
+    "alpha": [
+     1,
+     0,
+     0,
+     0,
+     1,
+     2,
+     3,
+     2
+    ],
+    "beta": [
+     3,
+     5,
+     7,
+     9,
+     11,
+     13,
+     15
+    ],
+    "rho": 0.9999999999999993,
+    "pole_inside": false,
+    "max_order_on_circle": 2,
+    "predicted": "poly1",
+    "observed": "poly1",
+    "agree": true
+   },
+   {
+    "lattice": "radP3",
+    "alpha": [
+     2,
+     1,
+     0,
+     0,
+     0,
+     1,
+     2,
+     3
+    ],
+    "beta": [
+     3,
+     5,
+     7,
+     9,
+     11,
+     13,
+     15
+    ],
+    "rho": 0.9999999999999993,
+    "pole_inside": false,
+    "max_order_on_circle": 2,
+    "predicted": "poly1",
+    "observed": "poly1",
+    "agree": true
+   },
+   {
+    "lattice": "radP4",
+    "alpha": [
+     3,
+     2,
+     1,
+     0,
+     0,
+     0,
+     1,
+     2
+    ],
+    "beta": [
+     3,
+     5,
+     7,
+     9,
+     11,
+     13,
+     15
+    ],
+    "rho": 0.9999999999999993,
+    "pole_inside": false,
+    "max_order_on_circle": 2,
+    "predicted": "poly1",
+    "observed": "poly1",
+    "agree": true
+   },
+   {
+    "lattice": "radP5",
+    "alpha": [
+     2,
+     3,
+     2,
+     1,
+     0,
+     0,
+     0,
+     1
+    ],
+    "beta": [
+     3,
+     5,
+     7,
+     9,
+     11,
+     13,
+     15
+    ],
+    "rho": 0.9999999999999993,
+    "pole_inside": false,
+    "max_order_on_circle": 2,
+    "predicted": "poly1",
+    "observed": "poly1",
+    "agree": true
+   },
+   {
+    "lattice": "radP6",
+    "alpha": [
+     1,
+     2,
+     3,
+     2,
+     1,
+     0,
+     0,
+     0
+    ],
+    "beta": [
+     3,
+     5,
+     7,
+     9,
+     11,
+     13,
+     15
+    ],
+    "rho": 0.9999999999999993,
+    "pole_inside": false,
+    "max_order_on_circle": 2,
+    "predicted": "poly1",
+    "observed": "poly1",
+    "agree": true
+   },
+   {
+    "lattice": "radP7",
+    "alpha": [
+     0,
+     1,
+     2,
+     3,
+     2,
+     1,
+     0,
+     0
+    ],
+    "beta": [
+     3,
+     5,
+     7,
+     9,
+     11,
+     13,
+     15
+    ],
+    "rho": 0.9999999999999993,
+    "pole_inside": false,
+    "max_order_on_circle": 2,
+    "predicted": "poly1",
+    "observed": "poly1",
+    "agree": true
+   },
+   {
+    "lattice": "rand0-1-2-6",
+    "alpha": [
+     1,
+     0,
+     1,
+     2,
+     3,
+     2,
+     1,
+     2
+    ],
+    "beta": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "rho": 0.9999999999999993,
+    "pole_inside": false,
+    "max_order_on_circle": 1,
+    "predicted": "poly0",
+    "observed": "poly0",
+    "agree": true
+   },
+   {
+    "lattice": "rand6-5-3",
+    "alpha": [
+     2,
+     3,
+     3,
+     2,
+     1,
+     0,
+     0,
+     1
+    ],
+    "beta": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "rho": 1.0,
+    "pole_inside": false,
+    "max_order_on_circle": 1,
+    "predicted": "poly0",
+    "observed": "poly0",
+    "agree": true
+   },
+   {
+    "lattice": "rand5-2",
+    "alpha": [
+     3,
+     2,
+     1,
+     2,
+     1,
+     0,
+     1,
+     2
+    ],
+    "beta": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "rho": 0.9999999999999993,
+    "pole_inside": false,
+    "max_order_on_circle": 1,
+    "predicted": "poly0",
+    "observed": "poly0",
+    "agree": true
+   },
+   {
+    "lattice": "rand5-7-6",
+    "alpha": [
+     1,
+     2,
+     3,
+     4,
+     3,
+     2,
+     1,
+     0
+    ],
+    "beta": [
+     1,
+     0
+    ],
+    "rho": Infinity,
+    "pole_inside": false,
+    "max_order_on_circle": 0,
+    "predicted": "finite",
+    "observed": "finite",
+    "agree": true
+   },
+   {
+    "lattice": "rand5-0",
+    "alpha": [
+     0,
+     1,
+     2,
+     2,
+     1,
+     0,
+     1,
+     1
+    ],
+    "beta": [
+     2,
+     4,
+     6,
+     8,
+     10,
+     12,
+     14
+    ],
+    "rho": 0.9999999999999993,
+    "pole_inside": false,
+    "max_order_on_circle": 1,
+    "predicted": "poly0",
+    "observed": "poly1",
+    "agree": false
+   },
+   {
+    "lattice": "rand4-3",
+    "alpha": [
+     3,
+     2,
+     1,
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "beta": [
+     1,
+     0
+    ],
+    "rho": Infinity,
+    "pole_inside": false,
+    "max_order_on_circle": 0,
+    "predicted": "finite",
+    "observed": "finite",
+    "agree": true
+   },
+   {
+    "lattice": "rand5-6-4",
+    "alpha": [
+     3,
+     3,
+     2,
+     1,
+     0,
+     0,
+     1,
+     2
+    ],
+    "beta": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "rho": 1.0,
+    "pole_inside": false,
+    "max_order_on_circle": 1,
+    "predicted": "poly0",
+    "observed": "poly0",
+    "agree": true
+   },
+   {
+    "lattice": "rand0-4",
+    "alpha": [
+     0,
+     1,
+     2,
+     2,
+     1,
+     2,
+     2,
+     1
+    ],
+    "beta": [
+     2,
+     4,
+     6,
+     8,
+     10,
+     12,
+     14
+    ],
+    "rho": 0.9999999999999993,
+    "pole_inside": false,
+    "max_order_on_circle": 2,
+    "predicted": "poly1",
+    "observed": "poly1",
+    "agree": true
+   },
+   {
+    "lattice": "rand0-3-6",
+    "alpha": [
+     0,
+     1,
+     1,
+     0,
+     1,
+     2,
+     1,
+     1
+    ],
+    "beta": [
+     3,
+     5,
+     7,
+     9,
+     11,
+     13,
+     15
+    ],
+    "rho": 0.9999999999999993,
+    "pole_inside": false,
+    "max_order_on_circle": 2,
+    "predicted": "poly1",
+    "observed": "poly1",
+    "agree": true
+   },
+   {
+    "lattice": "rand1-5",
+    "alpha": [
+     2,
+     1,
+     2,
+     2,
+     1,
+     0,
+     1,
+     2
+    ],
+    "beta": [
+     2,
+     4,
+     6,
+     8,
+     10,
+     12,
+     14
+    ],
+    "rho": 0.9999999999999993,
+    "pole_inside": false,
+    "max_order_on_circle": 2,
+    "predicted": "poly1",
+    "observed": "poly1",
+    "agree": true
+   }
+  ],
+  "tree7": [
+   {
+    "lattice": "radP0",
+    "alpha": [
+     0,
+     0,
+     1,
+     2,
+     1,
+     2,
+     2
+    ],
+    "beta": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "rho": 1.0,
+    "pole_inside": false,
+    "max_order_on_circle": 1,
+    "predicted": "poly0",
+    "observed": "poly0",
+    "agree": true
+   },
+   {
+    "lattice": "radP1",
+    "alpha": [
+     0,
+     0,
+     0,
+     1,
+     0,
+     1,
+     1
+    ],
+    "beta": [
+     4,
+     6,
+     6,
+     6,
+     6,
+     6,
+     6
+    ],
+    "rho": 1.0,
+    "pole_inside": false,
+    "max_order_on_circle": 1,
+    "predicted": "poly0",
+    "observed": "poly0",
+    "agree": true
+   },
+   {
+    "lattice": "radP2",
+    "alpha": [
+     1,
+     0,
+     0,
+     0,
+     1,
+     2,
+     2
+    ],
+    "beta": [
+     3,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4
+    ],
+    "rho": 1.0,
+    "pole_inside": false,
+    "max_order_on_circle": 1,
+    "predicted": "poly0",
+    "observed": "poly0",
+    "agree": true
+   },
+   {
+    "lattice": "radP3",
+    "alpha": [
+     2,
+     1,
+     0,
+     0,
+     2,
+     3,
+     3
+    ],
+    "beta": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "rho": 1.0,
+    "pole_inside": false,
+    "max_order_on_circle": 1,
+    "predicted": "poly0",
+    "observed": "poly0",
+    "agree": true
+   },
+   {
+    "lattice": "radP4",
+    "alpha": [
+     1,
+     0,
+     1,
+     2,
+     0,
+     0,
+     0
+    ],
+    "beta": [
+     4,
+     6,
+     6,
+     6,
+     6,
+     6,
+     6
+    ],
+    "rho": 1.0,
+    "pole_inside": false,
+    "max_order_on_circle": 1,
+    "predicted": "poly0",
+    "observed": "poly0",
+    "agree": true
+   },
+   {
+    "lattice": "radP5",
+    "alpha": [
+     2,
+     1,
+     2,
+     3,
+     0,
+     0,
+     1
+    ],
+    "beta": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "rho": 1.0,
+    "pole_inside": false,
+    "max_order_on_circle": 1,
+    "predicted": "poly0",
+    "observed": "poly0",
+    "agree": true
+   },
+   {
+    "lattice": "radP6",
+    "alpha": [
+     2,
+     1,
+     2,
+     3,
+     0,
+     1,
+     0
+    ],
+    "beta": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "rho": 1.0,
+    "pole_inside": false,
+    "max_order_on_circle": 1,
+    "predicted": "poly0",
+    "observed": "poly0",
+    "agree": true
+   },
+   {
+    "lattice": "rand3-4",
+    "alpha": [
+     3,
+     2,
+     1,
+     0,
+     1,
+     2,
+     2
+    ],
+    "beta": [
+     2,
+     1,
+     0
+    ],
+    "rho": Infinity,
+    "pole_inside": false,
+    "max_order_on_circle": 0,
+    "predicted": "finite",
+    "observed": "short",
+    "agree": true
+   },
+   {
+    "lattice": "rand4-0-6-3",
+    "alpha": [
+     2,
+     1,
+     2,
+     2,
+     0,
+     1,
+     1
+    ],
+    "beta": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "rho": 1.0,
+    "pole_inside": false,
+    "max_order_on_circle": 1,
+    "predicted": "poly0",
+    "observed": "poly0",
+    "agree": true
+   },
+   {
+    "lattice": "rand4-1-5",
+    "alpha": [
+     1,
+     0,
+     1,
+     2,
+     1,
+     2,
+     2
+    ],
+    "beta": [
+     1,
+     0
+    ],
+    "rho": Infinity,
+    "pole_inside": false,
+    "max_order_on_circle": 0,
+    "predicted": "finite",
+    "observed": "finite",
+    "agree": true
+   },
+   {
+    "lattice": "rand1-0-4-3",
+    "alpha": [
+     1,
+     0,
+     1,
+     1,
+     1,
+     2,
+     2
+    ],
+    "beta": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "rho": 1.0,
+    "pole_inside": false,
+    "max_order_on_circle": 1,
+    "predicted": "poly0",
+    "observed": "poly0",
+    "agree": true
+   },
+   {
+    "lattice": "rand6-1-0-5",
+    "alpha": [
+     0,
+     1,
+     2,
+     3,
+     1,
+     1,
+     0
+    ],
+    "beta": [
+     3,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4
+    ],
+    "rho": 1.0,
+    "pole_inside": false,
+    "max_order_on_circle": 1,
+    "predicted": "poly0",
+    "observed": "poly0",
+    "agree": true
+   },
+   {
+    "lattice": "rand4-3-1-2",
+    "alpha": [
+     2,
+     1,
+     1,
+     0,
+     0,
+     1,
+     1
+    ],
+    "beta": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "rho": 1.0,
+    "pole_inside": false,
+    "max_order_on_circle": 1,
+    "predicted": "poly0",
+    "observed": "poly0",
+    "agree": true
+   },
+   {
+    "lattice": "rand5-2-3-1",
+    "alpha": [
+     2,
+     1,
+     2,
+     1,
+     1,
+     0,
+     2
+    ],
+    "beta": [
+     3,
+     3,
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "rho": 1.0,
+    "pole_inside": false,
+    "max_order_on_circle": 1,
+    "predicted": "poly0",
+    "observed": "poly0",
+    "agree": true
+   },
+   {
+    "lattice": "rand3-6-2-5",
+    "alpha": [
+     3,
+     2,
+     1,
+     2,
+     1,
+     2,
+     0
+    ],
+    "beta": [
+     2,
+     1,
+     0
+    ],
+    "rho": Infinity,
+    "pole_inside": false,
+    "max_order_on_circle": 0,
+    "predicted": "finite",
+    "observed": "short",
+    "agree": true
+   },
+   {
+    "lattice": "rand0-6-3",
+    "alpha": [
+     0,
+     1,
+     2,
+     2,
+     2,
+     3,
+     2
+    ],
+    "beta": [
+     3,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4
+    ],
+    "rho": 1.0,
+    "pole_inside": false,
+    "max_order_on_circle": 1,
+    "predicted": "poly0",
+    "observed": "poly0",
+    "agree": true
+   },
+   {
+    "lattice": "rand1-5-2-3",
+    "alpha": [
+     1,
+     0,
+     0,
+     0,
+     1,
+     1,
+     2
+    ],
+    "beta": [
+     4,
+     6,
+     6,
+     6,
+     6,
+     6,
+     6
+    ],
+    "rho": 1.0,
+    "pole_inside": false,
+    "max_order_on_circle": 1,
+    "predicted": "poly0",
+    "observed": "poly0",
+    "agree": true
+   }
+  ],
+  "C4pendant": [
+   {
+    "lattice": "radP0",
+    "alpha": [
+     0,
+     0,
+     1,
+     0,
+     0
+    ],
+    "beta": [
+     4,
+     7,
+     9,
+     11,
+     13,
+     15,
+     17,
+     19
+    ],
+    "rho": 1.0,
+    "pole_inside": false,
+    "max_order_on_circle": 2,
+    "predicted": "poly1",
+    "observed": "poly1",
+    "agree": true
+   },
+   {
+    "lattice": "radP1",
+    "alpha": [
+     0,
+     0,
+     0,
+     1,
+     1
+    ],
+    "beta": [
+     3,
+     5,
+     7,
+     9,
+     11,
+     13,
+     15,
+     17
+    ],
+    "rho": 1.0,
+    "pole_inside": false,
+    "max_order_on_circle": 2,
+    "predicted": "poly1",
+    "observed": "poly1",
+    "agree": true
+   },
+   {
+    "lattice": "radP2",
+    "alpha": [
+     1,
+     0,
+     0,
+     0,
+     2
+    ],
+    "beta": [
+     3,
+     5,
+     7,
+     9,
+     11,
+     13,
+     15,
+     17
+    ],
+    "rho": 1.0,
+    "pole_inside": false,
+    "max_order_on_circle": 2,
+    "predicted": "poly1",
+    "observed": "poly1",
+    "agree": true
+   },
+   {
+    "lattice": "radP3",
+    "alpha": [
+     0,
+     1,
+     0,
+     0,
+     1
+    ],
+    "beta": [
+     3,
+     5,
+     7,
+     9,
+     11,
+     13,
+     15,
+     17
+    ],
+    "rho": 1.0,
+    "pole_inside": false,
+    "max_order_on_circle": 2,
+    "predicted": "poly1",
+    "observed": "poly1",
+    "agree": true
+   },
+   {
+    "lattice": "radP4",
+    "alpha": [
+     0,
+     1,
+     2,
+     1,
+     0
+    ],
+    "beta": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "rho": 1.0,
+    "pole_inside": false,
+    "max_order_on_circle": 1,
+    "predicted": "poly0",
+    "observed": "poly0",
+    "agree": true
+   },
+   {
+    "lattice": "rand4-1-0",
+    "alpha": [
+     1,
+     1,
+     2,
+     2,
+     0
+    ],
+    "beta": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "rho": 1.0,
+    "pole_inside": false,
+    "max_order_on_circle": 1,
+    "predicted": "poly0",
+    "observed": "poly0",
+    "agree": true
+   },
+   {
+    "lattice": "rand0-3",
+    "alpha": [
+     0,
+     1,
+     2,
+     1,
+     1
+    ],
+    "beta": [
+     1,
+     0
+    ],
+    "rho": Infinity,
+    "pole_inside": false,
+    "max_order_on_circle": 0,
+    "predicted": "finite",
+    "observed": "finite",
+    "agree": true
+   },
+   {
+    "lattice": "rand3-0",
+    "alpha": [
+     1,
+     2,
+     1,
+     0,
+     2
+    ],
+    "beta": [
+     1,
+     0
+    ],
+    "rho": Infinity,
+    "pole_inside": false,
+    "max_order_on_circle": 0,
+    "predicted": "finite",
+    "observed": "finite",
+    "agree": true
+   },
+   {
+    "lattice": "rand1-4",
+    "alpha": [
+     1,
+     0,
+     1,
+     2,
+     1
+    ],
+    "beta": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "rho": 1.0,
+    "pole_inside": false,
+    "max_order_on_circle": 1,
+    "predicted": "poly0",
+    "observed": "poly0",
+    "agree": true
+   },
+   {
+    "lattice": "rand1-3-2",
+    "alpha": [
+     1,
+     0,
+     0,
+     1,
+     2
+    ],
+    "beta": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "rho": 1.0,
+    "pole_inside": false,
+    "max_order_on_circle": 1,
+    "predicted": "poly0",
+    "observed": "poly0",
+    "agree": true
+   },
+   {
+    "lattice": "rand0-1-3-2",
+    "alpha": [
+     1,
+     1,
+     0,
+     0,
+     2
+    ],
+    "beta": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "rho": 1.0,
+    "pole_inside": false,
+    "max_order_on_circle": 1,
+    "predicted": "poly0",
+    "observed": "poly0",
+    "agree": true
+   },
+   {
+    "lattice": "rand4-2-0",
+    "alpha": [
+     0,
+     1,
+     0,
+     1,
+     0
+    ],
+    "beta": [
+     3,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4
+    ],
+    "rho": 1.0,
+    "pole_inside": false,
+    "max_order_on_circle": 1,
+    "predicted": "poly0",
+    "observed": "poly0",
+    "agree": true
+   },
+   {
+    "lattice": "rand4-2",
+    "alpha": [
+     1,
+     2,
+     2,
+     2,
+     0
+    ],
+    "beta": [
+     2,
+     3,
+     5,
+     7,
+     9,
+     11,
+     13,
+     15
+    ],
+    "rho": 1.0,
+    "pole_inside": false,
+    "max_order_on_circle": 2,
+    "predicted": "poly1",
+    "observed": "poly1",
+    "agree": true
+   },
+   {
+    "lattice": "rand2-1",
+    "alpha": [
+     2,
+     1,
+     0,
+     1,
+     3
+    ],
+    "beta": [
+     1,
+     0
+    ],
+    "rho": Infinity,
+    "pole_inside": false,
+    "max_order_on_circle": 0,
+    "predicted": "finite",
+    "observed": "finite",
+    "agree": true
+   },
+   {
+    "lattice": "rand0-3-1",
+    "alpha": [
+     1,
+     0,
+     1,
+     1,
+     2
+    ],
+    "beta": [
+     2,
+     3,
+     5,
+     7,
+     9,
+     11,
+     13,
+     15
+    ],
+    "rho": 1.0,
+    "pole_inside": false,
+    "max_order_on_circle": 2,
+    "predicted": "poly1",
+    "observed": "poly1",
+    "agree": true
+   }
+  ],
+  "C6chord": [
+   {
+    "lattice": "radP0",
+    "alpha": [
+     0,
+     0,
+     1,
+     0,
+     1,
+     0
+    ],
+    "beta": [
+     4,
+     8,
+     12,
+     16,
+     20,
+     24,
+     28,
+     32
+    ],
+    "rho": 1.0,
+    "pole_inside": false,
+    "max_order_on_circle": 2,
+    "predicted": "poly1",
+    "observed": "poly1",
+    "agree": true
+   },
+   {
+    "lattice": "radP1",
+    "alpha": [
+     0,
+     0,
+     0,
+     1,
+     2,
+     1
+    ],
+    "beta": [
+     3,
+     5,
+     7,
+     9,
+     11,
+     13,
+     15,
+     17
+    ],
+    "rho": 1.0,
+    "pole_inside": false,
+    "max_order_on_circle": 2,
+    "predicted": "poly1",
+    "observed": "poly1",
+    "agree": true
+   },
+   {
+    "lattice": "radP2",
+    "alpha": [
+     1,
+     0,
+     0,
+     0,
+     1,
+     2
+    ],
+    "beta": [
+     3,
+     5,
+     7,
+     9,
+     11,
+     13,
+     15,
+     17
+    ],
+    "rho": 1.0,
+    "pole_inside": false,
+    "max_order_on_circle": 2,
+    "predicted": "poly1",
+    "observed": "poly1",
+    "agree": true
+   },
+   {
+    "lattice": "radP3",
+    "alpha": [
+     0,
+     1,
+     0,
+     0,
+     0,
+     1
+    ],
+    "beta": [
+     4,
+     8,
+     12,
+     16,
+     20,
+     24,
+     28,
+     32
+    ],
+    "rho": 1.0,
+    "pole_inside": false,
+    "max_order_on_circle": 2,
+    "predicted": "poly1",
+    "observed": "poly1",
+    "agree": true
+   },
+   {
+    "lattice": "radP4",
+    "alpha": [
+     1,
+     2,
+     1,
+     0,
+     0,
+     0
+    ],
+    "beta": [
+     3,
+     5,
+     7,
+     9,
+     11,
+     13,
+     15,
+     17
+    ],
+    "rho": 1.0,
+    "pole_inside": false,
+    "max_order_on_circle": 2,
+    "predicted": "poly1",
+    "observed": "poly1",
+    "agree": true
+   },
+   {
+    "lattice": "radP5",
+    "alpha": [
+     0,
+     1,
+     2,
+     1,
+     0,
+     0
+    ],
+    "beta": [
+     3,
+     5,
+     7,
+     9,
+     11,
+     13,
+     15,
+     17
+    ],
+    "rho": 1.0,
+    "pole_inside": false,
+    "max_order_on_circle": 2,
+    "predicted": "poly1",
+    "observed": "poly1",
+    "agree": true
+   },
+   {
+    "lattice": "rand3-2-4-1",
+    "alpha": [
+     1,
+     0,
+     1,
+     1,
+     0,
+     1
+    ],
+    "beta": [
+     2,
+     4,
+     8,
+     12,
+     16,
+     20,
+     24,
+     28
+    ],
+    "rho": 1.0,
+    "pole_inside": false,
+    "max_order_on_circle": 2,
+    "predicted": "poly1",
+    "observed": "poly1",
+    "agree": true
+   },
+   {
+    "lattice": "rand2-4-3",
+    "alpha": [
+     1,
+     2,
+     1,
+     0,
+     1,
+     2
+    ],
+    "beta": [
+     1,
+     0
+    ],
+    "rho": Infinity,
+    "pole_inside": false,
+    "max_order_on_circle": 0,
+    "predicted": "finite",
+    "observed": "finite",
+    "agree": true
+   },
+   {
+    "lattice": "rand3-1",
+    "alpha": [
+     1,
+     1,
+     1,
+     0,
+     1,
+     2
+    ],
+    "beta": [
+     2,
+     3,
+     5,
+     7,
+     9,
+     11,
+     13,
+     15
+    ],
+    "rho": 1.0,
+    "pole_inside": false,
+    "max_order_on_circle": 2,
+    "predicted": "poly1",
+    "observed": "poly1",
+    "agree": true
+   },
+   {
+    "lattice": "rand3-0-1",
+    "alpha": [
+     0,
+     1,
+     2,
+     1,
+     2,
+     1
+    ],
+    "beta": [
+     1,
+     0
+    ],
+    "rho": Infinity,
+    "pole_inside": false,
+    "max_order_on_circle": 0,
+    "predicted": "finite",
+    "observed": "finite",
+    "agree": true
+   },
+   {
+    "lattice": "rand5-3-0-4",
+    "alpha": [
+     0,
+     1,
+     2,
+     1,
+     0,
+     1
+    ],
+    "beta": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "rho": 1.0,
+    "pole_inside": false,
+    "max_order_on_circle": 1,
+    "predicted": "poly0",
+    "observed": "poly0",
+    "agree": true
+   },
+   {
+    "lattice": "rand3-1-2-4",
+    "alpha": [
+     1,
+     1,
+     0,
+     0,
+     0,
+     1
+    ],
+    "beta": [
+     3,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4
+    ],
+    "rho": 1.0,
+    "pole_inside": false,
+    "max_order_on_circle": 1,
+    "predicted": "poly0",
+    "observed": "poly0",
+    "agree": true
+   },
+   {
+    "lattice": "rand4-2-1-3",
+    "alpha": [
+     2,
+     1,
+     0,
+     1,
+     2,
+     3
+    ],
+    "beta": [
+     1,
+     0
+    ],
+    "rho": Infinity,
+    "pole_inside": false,
+    "max_order_on_circle": 0,
+    "predicted": "finite",
+    "observed": "finite",
+    "agree": true
+   },
+   {
+    "lattice": "rand5-1-3",
+    "alpha": [
+     1,
+     0,
+     1,
+     1,
+     1,
+     0
+    ],
+    "beta": [
+     3,
+     5,
+     8,
+     12,
+     16,
+     20,
+     24,
+     28
+    ],
+    "rho": 1.0,
+    "pole_inside": false,
+    "max_order_on_circle": 2,
+    "predicted": "poly1",
+    "observed": "poly1",
+    "agree": true
+   },
+   {
+    "lattice": "rand2-0-5",
+    "alpha": [
+     0,
+     1,
+     1,
+     1,
+     1,
+     0
+    ],
+    "beta": [
+     3,
+     5,
+     7,
+     9,
+     11,
+     13,
+     15,
+     17
+    ],
+    "rho": 1.0,
+    "pole_inside": false,
+    "max_order_on_circle": 2,
+    "predicted": "poly1",
+    "observed": "poly1",
+    "agree": true
+   }
+  ],
+  "cube": [
+   {
+    "lattice": "radP0",
+    "alpha": [
+     0,
+     0,
+     0,
+     1,
+     0,
+     1,
+     1,
+     2
+    ],
+    "beta": [
+     4,
+     9,
+     16,
+     25,
+     36,
+     49,
+     64
+    ],
+    "rho": 1.0,
+    "pole_inside": false,
+    "max_order_on_circle": 3,
+    "predicted": "poly2",
+    "observed": "exp",
+    "agree": false
+   },
+   {
+    "lattice": "radP1",
+    "alpha": [
+     0,
+     0,
+     1,
+     0,
+     1,
+     0,
+     2,
+     1
+    ],
+    "beta": [
+     4,
+     9,
+     16,
+     25,
+     36,
+     49,
+     64
+    ],
+    "rho": 1.0,
+    "pole_inside": false,
+    "max_order_on_circle": 3,
+    "predicted": "poly2",
+    "observed": "exp",
+    "agree": false
+   },
+   {
+    "lattice": "radP2",
+    "alpha": [
+     0,
+     1,
+     0,
+     0,
+     1,
+     2,
+     0,
+     1
+    ],
+    "beta": [
+     4,
+     9,
+     16,
+     25,
+     36,
+     49,
+     64
+    ],
+    "rho": 1.0,
+    "pole_inside": false,
+    "max_order_on_circle": 3,
+    "predicted": "poly2",
+    "observed": "exp",
+    "agree": false
+   },
+   {
+    "lattice": "radP3",
+    "alpha": [
+     1,
+     0,
+     0,
+     0,
+     2,
+     1,
+     1,
+     0
+    ],
+    "beta": [
+     4,
+     9,
+     16,
+     25,
+     36,
+     49,
+     64
+    ],
+    "rho": 1.0,
+    "pole_inside": false,
+    "max_order_on_circle": 3,
+    "predicted": "poly2",
+    "observed": "exp",
+    "agree": false
+   },
+   {
+    "lattice": "radP4",
+    "alpha": [
+     0,
+     1,
+     1,
+     2,
+     0,
+     0,
+     0,
+     1
+    ],
+    "beta": [
+     4,
+     9,
+     16,
+     25,
+     36,
+     49,
+     64
+    ],
+    "rho": 1.0,
+    "pole_inside": false,
+    "max_order_on_circle": 3,
+    "predicted": "poly2",
+    "observed": "exp",
+    "agree": false
+   },
+   {
+    "lattice": "radP5",
+    "alpha": [
+     1,
+     0,
+     2,
+     1,
+     0,
+     0,
+     1,
+     0
+    ],
+    "beta": [
+     4,
+     9,
+     16,
+     25,
+     36,
+     49,
+     64
+    ],
+    "rho": 1.0,
+    "pole_inside": false,
+    "max_order_on_circle": 3,
+    "predicted": "poly2",
+    "observed": "exp",
+    "agree": false
+   },
+   {
+    "lattice": "radP6",
+    "alpha": [
+     1,
+     2,
+     0,
+     1,
+     0,
+     1,
+     0,
+     0
+    ],
+    "beta": [
+     4,
+     9,
+     16,
+     25,
+     36,
+     49,
+     64
+    ],
+    "rho": 1.0,
+    "pole_inside": false,
+    "max_order_on_circle": 3,
+    "predicted": "poly2",
+    "observed": "exp",
+    "agree": false
+   },
+   {
+    "lattice": "radP7",
+    "alpha": [
+     2,
+     1,
+     1,
+     0,
+     1,
+     0,
+     0,
+     0
+    ],
+    "beta": [
+     4,
+     9,
+     16,
+     25,
+     36,
+     49,
+     64
+    ],
+    "rho": 1.0,
+    "pole_inside": false,
+    "max_order_on_circle": 3,
+    "predicted": "poly2",
+    "observed": "exp",
+    "agree": false
+   },
+   {
+    "lattice": "rand1-5-4",
+    "alpha": [
+     2,
+     1,
+     3,
+     2,
+     1,
+     0,
+     2,
+     1
+    ],
+    "beta": [
+     1,
+     0
+    ],
+    "rho": Infinity,
+    "pole_inside": false,
+    "max_order_on_circle": 0,
+    "predicted": "finite",
+    "observed": "finite",
+    "agree": true
+   },
+   {
+    "lattice": "rand2-0",
+    "alpha": [
+     0,
+     1,
+     0,
+     1,
+     1,
+     2,
+     1,
+     2
+    ],
+    "beta": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "rho": 1.0,
+    "pole_inside": false,
+    "max_order_on_circle": 1,
+    "predicted": "poly0",
+    "observed": "poly0",
+    "agree": true
+   },
+   {
+    "lattice": "rand7-0-5-2",
+    "alpha": [
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0
+    ],
+    "beta": [
+     2,
+     6,
+     16,
+     30,
+     48,
+     70,
+     96
+    ],
+    "rho": 1.0,
+    "pole_inside": false,
+    "max_order_on_circle": 3,
+    "predicted": "poly2",
+    "observed": "exp",
+    "agree": false
+   },
+   {
+    "lattice": "rand6-5",
+    "alpha": [
+     2,
+     2,
+     1,
+     2,
+     1,
+     1,
+     0,
+     1
+    ],
+    "beta": [
+     2,
+     3,
+     5,
+     7,
+     9,
+     11,
+     13
+    ],
+    "rho": 1.0,
+    "pole_inside": false,
+    "max_order_on_circle": 2,
+    "predicted": "poly1",
+    "observed": "poly1",
+    "agree": true
+   },
+   {
+    "lattice": "rand4-0-6-7",
+    "alpha": [
+     1,
+     2,
+     1,
+     2,
+     1,
+     2,
+     0,
+     1
+    ],
+    "beta": [
+     2,
+     3,
+     5,
+     7,
+     9,
+     11,
+     13
+    ],
+    "rho": 1.0,
+    "pole_inside": false,
+    "max_order_on_circle": 2,
+    "predicted": "poly1",
+    "observed": "poly1",
+    "agree": true
+   },
+   {
+    "lattice": "rand4-1-0",
+    "alpha": [
+     1,
+     0,
+     2,
+     1,
+     2,
+     1,
+     3,
+     2
+    ],
+    "beta": [
+     1,
+     0
+    ],
+    "rho": Infinity,
+    "pole_inside": false,
+    "max_order_on_circle": 0,
+    "predicted": "finite",
+    "observed": "finite",
+    "agree": true
+   },
+   {
+    "lattice": "rand2-7-5",
+    "alpha": [
+     2,
+     1,
+     2,
+     2,
+     1,
+     0,
+     2,
+     1
+    ],
+    "beta": [
+     2,
+     4,
+     9,
+     16,
+     25,
+     36,
+     49
+    ],
+    "rho": 1.0,
+    "pole_inside": false,
+    "max_order_on_circle": 3,
+    "predicted": "poly2",
+    "observed": "exp",
+    "agree": false
+   },
+   {
+    "lattice": "rand7-0",
+    "alpha": [
+     1,
+     2,
+     2,
+     1,
+     2,
+     1,
+     1,
+     0
+    ],
+    "beta": [
+     2,
+     3,
+     5,
+     7,
+     9,
+     11,
+     13
+    ],
+    "rho": 1.0,
+    "pole_inside": false,
+    "max_order_on_circle": 2,
+    "predicted": "poly1",
+    "observed": "poly1",
+    "agree": true
+   },
+   {
+    "lattice": "rand3-2-5-1",
+    "alpha": [
+     2,
+     1,
+     1,
+     1,
+     1,
+     0,
+     2,
+     1
+    ],
+    "beta": [
+     3,
+     7,
+     14,
+     23,
+     34,
+     47,
+     62
+    ],
+    "rho": 1.0,
+    "pole_inside": false,
+    "max_order_on_circle": 3,
+    "predicted": "poly2",
+    "observed": "exp",
+    "agree": false
+   },
+   {
+    "lattice": "rand4-6-3-5",
+    "alpha": [
+     1,
+     1,
+     1,
+     0,
+     0,
+     1,
+     1,
+     1
+    ],
+    "beta": [
+     2,
+     6,
+     16,
+     30,
+     48,
+     70,
+     96
+    ],
+    "rho": 1.0,
+    "pole_inside": false,
+    "max_order_on_circle": 3,
+    "predicted": "poly2",
+    "observed": "exp",
+    "agree": false
+   }
+  ],
+  "K23": [
+   {
+    "lattice": "radP0",
+    "alpha": [
+     0,
+     1,
+     0,
+     0,
+     0
+    ],
+    "beta": [
+     4,
+     8,
+     14,
+     22,
+     34,
+     50,
+     74,
+     106
+    ],
+    "rho": 0.7071067811865475,
+    "pole_inside": true,
+    "max_order_on_circle": 1,
+    "predicted": "exp",
+    "observed": "exp",
+    "agree": true
+   },
+   {
+    "lattice": "radP1",
+    "alpha": [
+     1,
+     0,
+     0,
+     0,
+     0
+    ],
+    "beta": [
+     4,
+     8,
+     14,
+     22,
+     34,
+     50,
+     74,
+     106
+    ],
+    "rho": 0.7071067811865475,
+    "pole_inside": true,
+    "max_order_on_circle": 1,
+    "predicted": "exp",
+    "observed": "exp",
+    "agree": true
+   },
+   {
+    "lattice": "radP2",
+    "alpha": [
+     0,
+     0,
+     0,
+     1,
+     1
+    ],
+    "beta": [
+     3,
+     6,
+     10,
+     16,
+     24,
+     36,
+     52,
+     76
+    ],
+    "rho": 0.7071067811865475,
+    "pole_inside": true,
+    "max_order_on_circle": 1,
+    "predicted": "exp",
+    "observed": "exp",
+    "agree": true
+   },
+   {
+    "lattice": "radP3",
+    "alpha": [
+     0,
+     0,
+     1,
+     0,
+     1
+    ],
+    "beta": [
+     3,
+     6,
+     10,
+     16,
+     24,
+     36,
+     52,
+     76
+    ],
+    "rho": 0.7071067811865475,
+    "pole_inside": true,
+    "max_order_on_circle": 1,
+    "predicted": "exp",
+    "observed": "exp",
+    "agree": true
+   },
+   {
+    "lattice": "radP4",
+    "alpha": [
+     0,
+     0,
+     1,
+     1,
+     0
+    ],
+    "beta": [
+     3,
+     6,
+     10,
+     16,
+     24,
+     36,
+     52,
+     76
+    ],
+    "rho": 0.7071067811865475,
+    "pole_inside": true,
+    "max_order_on_circle": 1,
+    "predicted": "exp",
+    "observed": "exp",
+    "agree": true
+   },
+   {
+    "lattice": "rand4-0-1",
+    "alpha": [
+     0,
+     0,
+     1,
+     1,
+     1
+    ],
+    "beta": [
+     2,
+     3,
+     4,
+     6,
+     8,
+     12,
+     16,
+     24
+    ],
+    "rho": 0.7071067811865475,
+    "pole_inside": true,
+    "max_order_on_circle": 0,
+    "predicted": "exp",
+    "observed": "exp",
+    "agree": true
+   },
+   {
+    "lattice": "rand4-0-2-3",
+    "alpha": [
+     0,
+     2,
+     1,
+     1,
+     1
+    ],
+    "beta": [
+     1,
+     0
+    ],
+    "rho": Infinity,
+    "pole_inside": false,
+    "max_order_on_circle": 0,
+    "predicted": "finite",
+    "observed": "finite",
+    "agree": true
+   },
+   {
+    "lattice": "rand3-1",
+    "alpha": [
+     1,
+     0,
+     1,
+     0,
+     1
+    ],
+    "beta": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "rho": 1.0,
+    "pole_inside": false,
+    "max_order_on_circle": 1,
+    "predicted": "poly0",
+    "observed": "poly0",
+    "agree": true
+   },
+   {
+    "lattice": "rand2-1-3",
+    "alpha": [
+     1,
+     1,
+     1,
+     0,
+     2
+    ],
+    "beta": [
+     2,
+     3,
+     6,
+     10,
+     16,
+     24,
+     36,
+     52
+    ],
+    "rho": 0.7071067811865475,
+    "pole_inside": true,
+    "max_order_on_circle": 1,
+    "predicted": "exp",
+    "observed": "exp",
+    "agree": true
+   },
+   {
+    "lattice": "rand4-1-2",
+    "alpha": [
+     1,
+     1,
+     1,
+     2,
+     0
+    ],
+    "beta": [
+     2,
+     3,
+     6,
+     10,
+     16,
+     24,
+     36,
+     52
+    ],
+    "rho": 0.7071067811865475,
+    "pole_inside": true,
+    "max_order_on_circle": 1,
+    "predicted": "exp",
+    "observed": "exp",
+    "agree": true
+   },
+   {
+    "lattice": "rand1-3-2",
+    "alpha": [
+     2,
+     0,
+     1,
+     1,
+     1
+    ],
+    "beta": [
+     1,
+     0
+    ],
+    "rho": Infinity,
+    "pole_inside": false,
+    "max_order_on_circle": 0,
+    "predicted": "finite",
+    "observed": "finite",
+    "agree": true
+   },
+   {
+    "lattice": "rand2-0",
+    "alpha": [
+     1,
+     1,
+     0,
+     2,
+     2
+    ],
+    "beta": [
+     1,
+     0
+    ],
+    "rho": Infinity,
+    "pole_inside": false,
+    "max_order_on_circle": 0,
+    "predicted": "finite",
+    "observed": "finite",
+    "agree": true
+   },
+   {
+    "lattice": "rand1-0",
+    "alpha": [
+     0,
+     1,
+     1,
+     1,
+     1
+    ],
+    "beta": [
+     2,
+     4,
+     8,
+     14,
+     22,
+     34,
+     50,
+     74
+    ],
+    "rho": 0.7071067811865475,
+    "pole_inside": true,
+    "max_order_on_circle": 1,
+    "predicted": "exp",
+    "observed": "exp",
+    "agree": true
+   },
+   {
+    "lattice": "rand3-2-4-1",
+    "alpha": [
+     1,
+     0,
+     1,
+     0,
+     0
+    ],
+    "beta": [
+     3,
+     5,
+     8,
+     12,
+     18,
+     26,
+     38,
+     54
+    ],
+    "rho": 0.7071067811865475,
+    "pole_inside": true,
+    "max_order_on_circle": 1,
+    "predicted": "exp",
+    "observed": "exp",
+    "agree": true
+   },
+   {
+    "lattice": "rand4-2-1",
+    "alpha": [
+     1,
+     0,
+     0,
+     1,
+     1
+    ],
+    "beta": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "rho": 1.0,
+    "pole_inside": false,
+    "max_order_on_circle": 1,
+    "predicted": "poly0",
+    "observed": "poly0",
+    "agree": true
+   }
+  ]
+ }
+}

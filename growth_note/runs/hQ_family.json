@@ -1,0 +1,136 @@
+[
+ {
+  "graph": "Q3",
+  "n": 8,
+  "partial_cube": true,
+  "com": true,
+  "zero_in_disc": false,
+  "min_noncyclotomic_zero": null,
+  "noncyclotomic": []
+ },
+ {
+  "graph": "C6",
+  "n": 6,
+  "partial_cube": true,
+  "com": true,
+  "zero_in_disc": false,
+  "min_noncyclotomic_zero": null,
+  "noncyclotomic": []
+ },
+ {
+  "graph": "P5",
+  "n": 5,
+  "partial_cube": true,
+  "com": true,
+  "zero_in_disc": false,
+  "min_noncyclotomic_zero": null,
+  "noncyclotomic": []
+ },
+ {
+  "graph": "Q3-v",
+  "n": 7,
+  "partial_cube": true,
+  "com": true,
+  "zero_in_disc": false,
+  "min_noncyclotomic_zero": null,
+  "noncyclotomic": []
+ },
+ {
+  "graph": "K4 full subdivision",
+  "n": 10,
+  "partial_cube": true,
+  "com": false,
+  "zero_in_disc": true,
+  "min_noncyclotomic_zero": 0.759836,
+  "noncyclotomic": [
+   "3*q**4 + 2*q**2 + 1"
+  ]
+ },
+ {
+  "graph": "Q4^-*",
+  "n": 14,
+  "partial_cube": true,
+  "com": false,
+  "zero_in_disc": false,
+  "min_noncyclotomic_zero": null,
+  "noncyclotomic": []
+ },
+ {
+  "graph": "Q4^--(1)",
+  "n": 13,
+  "partial_cube": true,
+  "com": false,
+  "zero_in_disc": false,
+  "min_noncyclotomic_zero": null,
+  "noncyclotomic": []
+ },
+ {
+  "graph": "Q4^--(2)",
+  "n": 12,
+  "partial_cube": true,
+  "com": false,
+  "zero_in_disc": true,
+  "min_noncyclotomic_zero": 0.858692,
+  "noncyclotomic": [
+   "q**6 - q**4 - q**2 - 1"
+  ]
+ },
+ {
+  "graph": "Q4^--(3)",
+  "n": 11,
+  "partial_cube": true,
+  "com": false,
+  "zero_in_disc": true,
+  "min_noncyclotomic_zero": 0.797876,
+  "noncyclotomic": [
+   "2*q**6 - q**4 - q**2 - 1"
+  ]
+ },
+ {
+  "graph": "Q4^--(4)",
+  "n": 10,
+  "partial_cube": true,
+  "com": false,
+  "zero_in_disc": true,
+  "min_noncyclotomic_zero": 0.759836,
+  "noncyclotomic": [
+   "3*q**4 + 2*q**2 + 1"
+  ]
+ },
+ {
+  "graph": "Q5^-*",
+  "n": 30,
+  "partial_cube": true,
+  "com": false
+ },
+ {
+  "graph": "Q5^--(1)",
+  "n": 29,
+  "partial_cube": true,
+  "com": false
+ },
+ {
+  "graph": "Q5^--(2)",
+  "n": 28,
+  "partial_cube": true,
+  "com": false
+ },
+ {
+  "graph": "Q5^--(3)",
+  "n": 27,
+  "partial_cube": true,
+  "com": false
+ },
+ {
+  "graph": "Q5^--(4)",
+  "n": 26,
+  "partial_cube": true,
+  "com": false
+ },
+ {
+  "graph": "Q5^--(5)",
+  "n": 25,
+  "partial_cube": true,
+  "com": false
+ }
+]

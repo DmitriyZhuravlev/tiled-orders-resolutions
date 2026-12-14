@@ -1,0 +1,3401 @@
+{
+ "all_hold": true,
+ "cases": [
+  {
+   "metric": "line (100,100,200)",
+   "D": [
+    [
+     0,
+     100,
+     200
+    ],
+    [
+     100,
+     0,
+     100
+    ],
+    [
+     200,
+     100,
+     0
+    ]
+   ],
+   "simple": {
+    "0": {
+     "Lambda": [
+      1,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+     ],
+     "A1": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "A2": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "A2_matches_shamash_graded": true,
+     "A3": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "A3_matches_shamash_graded": true,
+     "A5": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "A5_matches_shamash_graded": true
+    },
+    "1": {
+     "Lambda": [
+      1,
+      3,
+      4,
+      4,
+      4,
+      4,
+      4
+     ],
+     "A1": [
+      1,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+     ],
+     "A2": [
+      1,
+      3,
+      5,
+      7,
+      9,
+      11,
+      13
+     ],
+     "A2_matches_shamash_graded": true,
+     "A3": [
+      1,
+      3,
+      5,
+      7,
+      9,
+      11,
+      13
+     ],
+     "A3_matches_shamash_graded": true,
+     "A5": [
+      1,
+      3,
+      5,
+      7,
+      9,
+      11,
+      13
+     ],
+     "A5_matches_shamash_graded": true
+    },
+    "2": {
+     "Lambda": [
+      1,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+     ],
+     "A1": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "A2": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "A2_matches_shamash_graded": true,
+     "A3": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "A3_matches_shamash_graded": true,
+     "A5": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "A5_matches_shamash_graded": true
+    }
+   },
+   "lattice": {
+    "M(0)": {
+     "Lambda": [
+      3,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+     ],
+     "A1": [
+      3,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+     ],
+     "A1_equals_Lambda_graded": true,
+     "A2": [
+      3,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+     ],
+     "A2_equals_Lambda_graded": true,
+     "A3": [
+      3,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+     ],
+     "A3_equals_Lambda_graded": true,
+     "A5": [
+      3,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+     ],
+     "A5_equals_Lambda_graded": true
+    },
+    "two seeds": {
+     "Lambda": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+     ],
+     "A1": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+     ],
+     "A1_equals_Lambda_graded": true,
+     "A2": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+     ],
+     "A2_equals_Lambda_graded": true,
+     "A3": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+     ],
+     "A3_equals_Lambda_graded": true,
+     "A5": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+     ],
+     "A5_equals_Lambda_graded": true
+    }
+   }
+  },
+  {
+   "metric": "slight bend (100,104,202)",
+   "D": [
+    [
+     0,
+     100,
+     202
+    ],
+    [
+     100,
+     0,
+     104
+    ],
+    [
+     202,
+     104,
+     0
+    ]
+   ],
+   "simple": {
+    "0": {
+     "Lambda": [
+      1,
+      3,
+      6,
+      12,
+      24,
+      48,
+      96
+     ],
+     "A1": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      64
+     ],
+     "A2": [
+      1,
+      3,
+      7,
+      15,
+      31,
+      63,
+      127
+     ],
+     "A2_matches_shamash_graded": true,
+     "A3": [
+      1,
+      3,
+      7,
+      15,
+      31,
+      63,
+      127
+     ],
+     "A3_matches_shamash_graded": true,
+     "A5": [
+      1,
+      3,
+      7,
+      15,
+      31,
+      63,
+      127
+     ],
+     "A5_matches_shamash_graded": true
+    },
+    "1": {
+     "Lambda": [
+      1,
+      3,
+      6,
+      12,
+      24,
+      48,
+      96
+     ],
+     "A1": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      64
+     ],
+     "A2": [
+      1,
+      3,
+      7,
+      15,
+      31,
+      63,
+      127
+     ],
+     "A2_matches_shamash_graded": true,
+     "A3": [
+      1,
+      3,
+      7,
+      15,
+      31,
+      63,
+      127
+     ],
+     "A3_matches_shamash_graded": true,
+     "A5": [
+      1,
+      3,
+      7,
+      15,
+      31,
+      63,
+      127
+     ],
+     "A5_matches_shamash_graded": true
+    },
+    "2": {
+     "Lambda": [
+      1,
+      3,
+      6,
+      12,
+      24,
+      48,
+      96
+     ],
+     "A1": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      64
+     ],
+     "A2": [
+      1,
+      3,
+      7,
+      15,
+      31,
+      63,
+      127
+     ],
+     "A2_matches_shamash_graded": true,
+     "A3": [
+      1,
+      3,
+      7,
+      15,
+      31,
+      63,
+      127
+     ],
+     "A3_matches_shamash_graded": true,
+     "A5": [
+      1,
+      3,
+      7,
+      15,
+      31,
+      63,
+      127
+     ],
+     "A5_matches_shamash_graded": true
+    }
+   },
+   "lattice": {
+    "M(0)": {
+     "Lambda": [
+      3,
+      6,
+      12,
+      24,
+      48,
+      96,
+      192
+     ],
+     "A1": [
+      3,
+      6,
+      12,
+      24,
+      48,
+      96,
+      192
+     ],
+     "A1_equals_Lambda_graded": true,
+     "A2": [
+      3,
+      6,
+      12,
+      24,
+      48,
+      96,
+      192
+     ],
+     "A2_equals_Lambda_graded": true,
+     "A3": [
+      3,
+      6,
+      12,
+      24,
+      48,
+      96,
+      192
+     ],
+     "A3_equals_Lambda_graded": true,
+     "A5": [
+      3,
+      6,
+      12,
+      24,
+      48,
+      96,
+      192
+     ],
+     "A5_equals_Lambda_graded": true
+    },
+    "two seeds": {
+     "Lambda": [
+      2,
+      3,
+      6,
+      12,
+      24,
+      48,
+      96
+     ],
+     "A1": [
+      2,
+      3,
+      6,
+      12,
+      24,
+      48,
+      96
+     ],
+     "A1_equals_Lambda_graded": true,
+     "A2": [
+      2,
+      3,
+      6,
+      12,
+      24,
+      48,
+      96
+     ],
+     "A2_equals_Lambda_graded": true,
+     "A3": [
+      2,
+      3,
+      6,
+      12,
+      24,
+      48,
+      96
+     ],
+     "A3_equals_Lambda_graded": true,
+     "A5": [
+      2,
+      3,
+      6,
+      12,
+      24,
+      48,
+      96
+     ],
+     "A5_equals_Lambda_graded": true
+    }
+   }
+  },
+  {
+   "metric": "right angle (100,100,142)",
+   "D": [
+    [
+     0,
+     100,
+     142
+    ],
+    [
+     100,
+     0,
+     100
+    ],
+    [
+     142,
+     100,
+     0
+    ]
+   ],
+   "simple": {
+    "0": {
+     "Lambda": [
+      1,
+      3,
+      6,
+      12,
+      24,
+      48,
+      96
+     ],
+     "A1": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      64
+     ],
+     "A2": [
+      1,
+      3,
+      7,
+      15,
+      31,
+      63,
+      127
+     ],
+     "A2_matches_shamash_graded": true,
+     "A3": [
+      1,
+      3,
+      7,
+      15,
+      31,
+      63,
+      127
+     ],
+     "A3_matches_shamash_graded": true,
+     "A5": [
+      1,
+      3,
+      7,
+      15,
+      31,
+      63,
+      127
+     ],
+     "A5_matches_shamash_graded": true
+    },
+    "1": {
+     "Lambda": [
+      1,
+      3,
+      6,
+      12,
+      24,
+      48,
+      96
+     ],
+     "A1": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      64
+     ],
+     "A2": [
+      1,
+      3,
+      7,
+      15,
+      31,
+      63,
+      127
+     ],
+     "A2_matches_shamash_graded": true,
+     "A3": [
+      1,
+      3,
+      7,
+      15,
+      31,
+      63,
+      127
+     ],
+     "A3_matches_shamash_graded": true,
+     "A5": [
+      1,
+      3,
+      7,
+      15,
+      31,
+      63,
+      127
+     ],
+     "A5_matches_shamash_graded": true
+    },
+    "2": {
+     "Lambda": [
+      1,
+      3,
+      6,
+      12,
+      24,
+      48,
+      96
+     ],
+     "A1": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      64
+     ],
+     "A2": [
+      1,
+      3,
+      7,
+      15,
+      31,
+      63,
+      127
+     ],
+     "A2_matches_shamash_graded": true,
+     "A3": [
+      1,
+      3,
+      7,
+      15,
+      31,
+      63,
+      127
+     ],
+     "A3_matches_shamash_graded": true,
+     "A5": [
+      1,
+      3,
+      7,
+      15,
+      31,
+      63,
+      127
+     ],
+     "A5_matches_shamash_graded": true
+    }
+   },
+   "lattice": {
+    "M(0)": {
+     "Lambda": [
+      3,
+      6,
+      12,
+      24,
+      48,
+      96,
+      192
+     ],
+     "A1": [
+      3,
+      6,
+      12,
+      24,
+      48,
+      96,
+      192
+     ],
+     "A1_equals_Lambda_graded": true,
+     "A2": [
+      3,
+      6,
+      12,
+      24,
+      48,
+      96,
+      192
+     ],
+     "A2_equals_Lambda_graded": true,
+     "A3": [
+      3,
+      6,
+      12,
+      24,
+      48,
+      96,
+      192
+     ],
+     "A3_equals_Lambda_graded": true,
+     "A5": [
+      3,
+      6,
+      12,
+      24,
+      48,
+      96,
+      192
+     ],
+     "A5_equals_Lambda_graded": true
+    },
+    "two seeds": {
+     "Lambda": [
+      2,
+      3,
+      6,
+      12,
+      24,
+      48,
+      96
+     ],
+     "A1": [
+      2,
+      3,
+      6,
+      12,
+      24,
+      48,
+      96
+     ],
+     "A1_equals_Lambda_graded": true,
+     "A2": [
+      2,
+      3,
+      6,
+      12,
+      24,
+      48,
+      96
+     ],
+     "A2_equals_Lambda_graded": true,
+     "A3": [
+      2,
+      3,
+      6,
+      12,
+      24,
+      48,
+      96
+     ],
+     "A3_equals_Lambda_graded": true,
+     "A5": [
+      2,
+      3,
+      6,
+      12,
+      24,
+      48,
+      96
+     ],
+     "A5_equals_Lambda_graded": true
+    }
+   }
+  },
+  {
+   "metric": "P4",
+   "D": [
+    [
+     0,
+     1,
+     2,
+     3
+    ],
+    [
+     1,
+     0,
+     1,
+     2
+    ],
+    [
+     2,
+     1,
+     0,
+     1
+    ],
+    [
+     3,
+     2,
+     1,
+     0
+    ]
+   ],
+   "simple": {
+    "0": {
+     "Lambda": [
+      1,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+     ],
+     "A1": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "A2": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "A2_matches_shamash_graded": true,
+     "A3": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "A3_matches_shamash_graded": true,
+     "A5": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "A5_matches_shamash_graded": true
+    },
+    "1": {
+     "Lambda": [
+      1,
+      3,
+      4,
+      4,
+      4,
+      4,
+      4
+     ],
+     "A1": [
+      1,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+     ],
+     "A2": [
+      1,
+      3,
+      5,
+      7,
+      9,
+      11,
+      13
+     ],
+     "A2_matches_shamash_graded": true,
+     "A3": [
+      1,
+      3,
+      5,
+      7,
+      9,
+      11,
+      13
+     ],
+     "A3_matches_shamash_graded": true,
+     "A5": [
+      1,
+      3,
+      5,
+      7,
+      9,
+      11,
+      13
+     ],
+     "A5_matches_shamash_graded": true
+    },
+    "2": {
+     "Lambda": [
+      1,
+      3,
+      4,
+      4,
+      4,
+      4,
+      4
+     ],
+     "A1": [
+      1,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+     ],
+     "A2": [
+      1,
+      3,
+      5,
+      7,
+      9,
+      11,
+      13
+     ],
+     "A2_matches_shamash_graded": true,
+     "A3": [
+      1,
+      3,
+      5,
+      7,
+      9,
+      11,
+      13
+     ],
+     "A3_matches_shamash_graded": true,
+     "A5": [
+      1,
+      3,
+      5,
+      7,
+      9,
+      11,
+      13
+     ],
+     "A5_matches_shamash_graded": true
+    },
+    "3": {
+     "Lambda": [
+      1,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+     ],
+     "A1": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "A2": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "A2_matches_shamash_graded": true,
+     "A3": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "A3_matches_shamash_graded": true,
+     "A5": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "A5_matches_shamash_graded": true
+    }
+   },
+   "lattice": {
+    "M(0)": {
+     "Lambda": [
+      4,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6
+     ],
+     "A1": [
+      4,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6
+     ],
+     "A1_equals_Lambda_graded": true,
+     "A2": [
+      4,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6
+     ],
+     "A2_equals_Lambda_graded": true,
+     "A3": [
+      4,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6
+     ],
+     "A3_equals_Lambda_graded": true,
+     "A5": [
+      4,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6
+     ],
+     "A5_equals_Lambda_graded": true
+    },
+    "two seeds": {
+     "Lambda": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+     ],
+     "A1": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+     ],
+     "A1_equals_Lambda_graded": true,
+     "A2": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+     ],
+     "A2_equals_Lambda_graded": true,
+     "A3": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+     ],
+     "A3_equals_Lambda_graded": true,
+     "A5": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+     ],
+     "A5_equals_Lambda_graded": true
+    }
+   }
+  },
+  {
+   "metric": "C4",
+   "D": [
+    [
+     0,
+     1,
+     2,
+     1
+    ],
+    [
+     1,
+     0,
+     1,
+     2
+    ],
+    [
+     2,
+     1,
+     0,
+     1
+    ],
+    [
+     1,
+     2,
+     1,
+     0
+    ]
+   ],
+   "simple": {
+    "0": {
+     "Lambda": [
+      1,
+      3,
+      5,
+      7,
+      9,
+      11,
+      13
+     ],
+     "A1": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "A2": [
+      1,
+      3,
+      6,
+      10,
+      15,
+      21,
+      28
+     ],
+     "A2_matches_shamash_graded": true,
+     "A3": [
+      1,
+      3,
+      6,
+      10,
+      15,
+      21,
+      28
+     ],
+     "A3_matches_shamash_graded": true,
+     "A5": [
+      1,
+      3,
+      6,
+      10,
+      15,
+      21,
+      28
+     ],
+     "A5_matches_shamash_graded": true
+    },
+    "1": {
+     "Lambda": [
+      1,
+      3,
+      5,
+      7,
+      9,
+      11,
+      13
+     ],
+     "A1": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "A2": [
+      1,
+      3,
+      6,
+      10,
+      15,
+      21,
+      28
+     ],
+     "A2_matches_shamash_graded": true,
+     "A3": [
+      1,
+      3,
+      6,
+      10,
+      15,
+      21,
+      28
+     ],
+     "A3_matches_shamash_graded": true,
+     "A5": [
+      1,
+      3,
+      6,
+      10,
+      15,
+      21,
+      28
+     ],
+     "A5_matches_shamash_graded": true
+    },
+    "2": {
+     "Lambda": [
+      1,
+      3,
+      5,
+      7,
+      9,
+      11,
+      13
+     ],
+     "A1": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "A2": [
+      1,
+      3,
+      6,
+      10,
+      15,
+      21,
+      28
+     ],
+     "A2_matches_shamash_graded": true,
+     "A3": [
+      1,
+      3,
+      6,
+      10,
+      15,
+      21,
+      28
+     ],
+     "A3_matches_shamash_graded": true,
+     "A5": [
+      1,
+      3,
+      6,
+      10,
+      15,
+      21,
+      28
+     ],
+     "A5_matches_shamash_graded": true
+    },
+    "3": {
+     "Lambda": [
+      1,
+      3,
+      5,
+      7,
+      9,
+      11,
+      13
+     ],
+     "A1": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "A2": [
+      1,
+      3,
+      6,
+      10,
+      15,
+      21,
+      28
+     ],
+     "A2_matches_shamash_graded": true,
+     "A3": [
+      1,
+      3,
+      6,
+      10,
+      15,
+      21,
+      28
+     ],
+     "A3_matches_shamash_graded": true,
+     "A5": [
+      1,
+      3,
+      6,
+      10,
+      15,
+      21,
+      28
+     ],
+     "A5_matches_shamash_graded": true
+    }
+   },
+   "lattice": {
+    "M(0)": {
+     "Lambda": [
+      4,
+      8,
+      12,
+      16,
+      20,
+      24,
+      28
+     ],
+     "A1": [
+      4,
+      8,
+      12,
+      16,
+      20,
+      24,
+      28
+     ],
+     "A1_equals_Lambda_graded": true,
+     "A2": [
+      4,
+      8,
+      12,
+      16,
+      20,
+      24,
+      28
+     ],
+     "A2_equals_Lambda_graded": true,
+     "A3": [
+      4,
+      8,
+      12,
+      16,
+      20,
+      24,
+      28
+     ],
+     "A3_equals_Lambda_graded": true,
+     "A5": [
+      4,
+      8,
+      12,
+      16,
+      20,
+      24,
+      28
+     ],
+     "A5_equals_Lambda_graded": true
+    },
+    "two seeds": {
+     "Lambda": [
+      2,
+      3,
+      5,
+      7,
+      9,
+      11,
+      13
+     ],
+     "A1": [
+      2,
+      3,
+      5,
+      7,
+      9,
+      11,
+      13
+     ],
+     "A1_equals_Lambda_graded": true,
+     "A2": [
+      2,
+      3,
+      5,
+      7,
+      9,
+      11,
+      13
+     ],
+     "A2_equals_Lambda_graded": true,
+     "A3": [
+      2,
+      3,
+      5,
+      7,
+      9,
+      11,
+      13
+     ],
+     "A3_equals_Lambda_graded": true,
+     "A5": [
+      2,
+      3,
+      5,
+      7,
+      9,
+      11,
+      13
+     ],
+     "A5_equals_Lambda_graded": true
+    }
+   }
+  },
+  {
+   "metric": "C5",
+   "D": [
+    [
+     0,
+     1,
+     2,
+     2,
+     1
+    ],
+    [
+     1,
+     0,
+     1,
+     2,
+     2
+    ],
+    [
+     2,
+     1,
+     0,
+     1,
+     2
+    ],
+    [
+     2,
+     2,
+     1,
+     0,
+     1
+    ],
+    [
+     1,
+     2,
+     2,
+     1,
+     0
+    ]
+   ],
+   "simple": {
+    "0": {
+     "Lambda": [
+      1,
+      3,
+      6,
+      12,
+      24,
+      48,
+      96
+     ],
+     "A1": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      64
+     ],
+     "A2": [
+      1,
+      3,
+      7,
+      15,
+      31,
+      63,
+      127
+     ],
+     "A2_matches_shamash_graded": true,
+     "A3": [
+      1,
+      3,
+      7,
+      15,
+      31,
+      63,
+      127
+     ],
+     "A3_matches_shamash_graded": true,
+     "A5": [
+      1,
+      3,
+      7,
+      15,
+      31,
+      63,
+      127
+     ],
+     "A5_matches_shamash_graded": true
+    },
+    "1": {
+     "Lambda": [
+      1,
+      3,
+      6,
+      12,
+      24,
+      48,
+      96
+     ],
+     "A1": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      64
+     ],
+     "A2": [
+      1,
+      3,
+      7,
+      15,
+      31,
+      63,
+      127
+     ],
+     "A2_matches_shamash_graded": true,
+     "A3": [
+      1,
+      3,
+      7,
+      15,
+      31,
+      63,
+      127
+     ],
+     "A3_matches_shamash_graded": true,
+     "A5": [
+      1,
+      3,
+      7,
+      15,
+      31,
+      63,
+      127
+     ],
+     "A5_matches_shamash_graded": true
+    },
+    "2": {
+     "Lambda": [
+      1,
+      3,
+      6,
+      12,
+      24,
+      48,
+      96
+     ],
+     "A1": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      64
+     ],
+     "A2": [
+      1,
+      3,
+      7,
+      15,
+      31,
+      63,
+      127
+     ],
+     "A2_matches_shamash_graded": true,
+     "A3": [
+      1,
+      3,
+      7,
+      15,
+      31,
+      63,
+      127
+     ],
+     "A3_matches_shamash_graded": true,
+     "A5": [
+      1,
+      3,
+      7,
+      15,
+      31,
+      63,
+      127
+     ],
+     "A5_matches_shamash_graded": true
+    },
+    "3": {
+     "Lambda": [
+      1,
+      3,
+      6,
+      12,
+      24,
+      48,
+      96
+     ],
+     "A1": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      64
+     ],
+     "A2": [
+      1,
+      3,
+      7,
+      15,
+      31,
+      63,
+      127
+     ],
+     "A2_matches_shamash_graded": true,
+     "A3": [
+      1,
+      3,
+      7,
+      15,
+      31,
+      63,
+      127
+     ],
+     "A3_matches_shamash_graded": true,
+     "A5": [
+      1,
+      3,
+      7,
+      15,
+      31,
+      63,
+      127
+     ],
+     "A5_matches_shamash_graded": true
+    },
+    "4": {
+     "Lambda": [
+      1,
+      3,
+      6,
+      12,
+      24,
+      48,
+      96
+     ],
+     "A1": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      64
+     ],
+     "A2": [
+      1,
+      3,
+      7,
+      15,
+      31,
+      63,
+      127
+     ],
+     "A2_matches_shamash_graded": true,
+     "A3": [
+      1,
+      3,
+      7,
+      15,
+      31,
+      63,
+      127
+     ],
+     "A3_matches_shamash_graded": true,
+     "A5": [
+      1,
+      3,
+      7,
+      15,
+      31,
+      63,
+      127
+     ],
+     "A5_matches_shamash_graded": true
+    }
+   },
+   "lattice": {
+    "M(0)": {
+     "Lambda": [
+      5,
+      10,
+      20,
+      40,
+      80,
+      160,
+      320
+     ],
+     "A1": [
+      5,
+      10,
+      20,
+      40,
+      80,
+      160,
+      320
+     ],
+     "A1_equals_Lambda_graded": true,
+     "A2": [
+      5,
+      10,
+      20,
+      40,
+      80,
+      160,
+      320
+     ],
+     "A2_equals_Lambda_graded": true,
+     "A3": [
+      5,
+      10,
+      20,
+      40,
+      80,
+      160,
+      320
+     ],
+     "A3_equals_Lambda_graded": true,
+     "A5": [
+      5,
+      10,
+      20,
+      40,
+      80,
+      160,
+      320
+     ],
+     "A5_equals_Lambda_graded": true
+    },
+    "two seeds": {
+     "Lambda": [
+      2,
+      3,
+      6,
+      12,
+      24,
+      48,
+      96
+     ],
+     "A1": [
+      2,
+      3,
+      6,
+      12,
+      24,
+      48,
+      96
+     ],
+     "A1_equals_Lambda_graded": true,
+     "A2": [
+      2,
+      3,
+      6,
+      12,
+      24,
+      48,
+      96
+     ],
+     "A2_equals_Lambda_graded": true,
+     "A3": [
+      2,
+      3,
+      6,
+      12,
+      24,
+      48,
+      96
+     ],
+     "A3_equals_Lambda_graded": true,
+     "A5": [
+      2,
+      3,
+      6,
+      12,
+      24,
+      48,
+      96
+     ],
+     "A5_equals_Lambda_graded": true
+    }
+   }
+  },
+  {
+   "metric": "C6",
+   "D": [
+    [
+     0,
+     1,
+     2,
+     3,
+     2,
+     1
+    ],
+    [
+     1,
+     0,
+     1,
+     2,
+     3,
+     2
+    ],
+    [
+     2,
+     1,
+     0,
+     1,
+     2,
+     3
+    ],
+    [
+     3,
+     2,
+     1,
+     0,
+     1,
+     2
+    ],
+    [
+     2,
+     3,
+     2,
+     1,
+     0,
+     1
+    ],
+    [
+     1,
+     2,
+     3,
+     2,
+     1,
+     0
+    ]
+   ],
+   "simple": {
+    "0": {
+     "Lambda": [
+      1,
+      3,
+      5,
+      7,
+      9,
+      11
+     ],
+     "A1": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "A2": [
+      1,
+      3,
+      6,
+      10,
+      15,
+      21
+     ],
+     "A2_matches_shamash_graded": true,
+     "A3": [
+      1,
+      3,
+      6,
+      10,
+      15,
+      21
+     ],
+     "A3_matches_shamash_graded": true,
+     "A5": [
+      1,
+      3,
+      6,
+      10,
+      15,
+      21
+     ],
+     "A5_matches_shamash_graded": true
+    },
+    "1": {
+     "Lambda": [
+      1,
+      3,
+      5,
+      7,
+      9,
+      11
+     ],
+     "A1": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "A2": [
+      1,
+      3,
+      6,
+      10,
+      15,
+      21
+     ],
+     "A2_matches_shamash_graded": true,
+     "A3": [
+      1,
+      3,
+      6,
+      10,
+      15,
+      21
+     ],
+     "A3_matches_shamash_graded": true,
+     "A5": [
+      1,
+      3,
+      6,
+      10,
+      15,
+      21
+     ],
+     "A5_matches_shamash_graded": true
+    },
+    "2": {
+     "Lambda": [
+      1,
+      3,
+      5,
+      7,
+      9,
+      11
+     ],
+     "A1": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "A2": [
+      1,
+      3,
+      6,
+      10,
+      15,
+      21
+     ],
+     "A2_matches_shamash_graded": true,
+     "A3": [
+      1,
+      3,
+      6,
+      10,
+      15,
+      21
+     ],
+     "A3_matches_shamash_graded": true,
+     "A5": [
+      1,
+      3,
+      6,
+      10,
+      15,
+      21
+     ],
+     "A5_matches_shamash_graded": true
+    },
+    "3": {
+     "Lambda": [
+      1,
+      3,
+      5,
+      7,
+      9,
+      11
+     ],
+     "A1": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "A2": [
+      1,
+      3,
+      6,
+      10,
+      15,
+      21
+     ],
+     "A2_matches_shamash_graded": true,
+     "A3": [
+      1,
+      3,
+      6,
+      10,
+      15,
+      21
+     ],
+     "A3_matches_shamash_graded": true,
+     "A5": [
+      1,
+      3,
+      6,
+      10,
+      15,
+      21
+     ],
+     "A5_matches_shamash_graded": true
+    },
+    "4": {
+     "Lambda": [
+      1,
+      3,
+      5,
+      7,
+      9,
+      11
+     ],
+     "A1": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "A2": [
+      1,
+      3,
+      6,
+      10,
+      15,
+      21
+     ],
+     "A2_matches_shamash_graded": true,
+     "A3": [
+      1,
+      3,
+      6,
+      10,
+      15,
+      21
+     ],
+     "A3_matches_shamash_graded": true,
+     "A5": [
+      1,
+      3,
+      6,
+      10,
+      15,
+      21
+     ],
+     "A5_matches_shamash_graded": true
+    },
+    "5": {
+     "Lambda": [
+      1,
+      3,
+      5,
+      7,
+      9,
+      11
+     ],
+     "A1": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "A2": [
+      1,
+      3,
+      6,
+      10,
+      15,
+      21
+     ],
+     "A2_matches_shamash_graded": true,
+     "A3": [
+      1,
+      3,
+      6,
+      10,
+      15,
+      21
+     ],
+     "A3_matches_shamash_graded": true,
+     "A5": [
+      1,
+      3,
+      6,
+      10,
+      15,
+      21
+     ],
+     "A5_matches_shamash_graded": true
+    }
+   },
+   "lattice": {
+    "M(0)": {
+     "Lambda": [
+      6,
+      12,
+      18,
+      24,
+      30,
+      36
+     ],
+     "A1": [
+      6,
+      12,
+      18,
+      24,
+      30,
+      36
+     ],
+     "A1_equals_Lambda_graded": true,
+     "A2": [
+      6,
+      12,
+      18,
+      24,
+      30,
+      36
+     ],
+     "A2_equals_Lambda_graded": true,
+     "A3": [
+      6,
+      12,
+      18,
+      24,
+      30,
+      36
+     ],
+     "A3_equals_Lambda_graded": true,
+     "A5": [
+      6,
+      12,
+      18,
+      24,
+      30,
+      36
+     ],
+     "A5_equals_Lambda_graded": true
+    },
+    "two seeds": {
+     "Lambda": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+     ],
+     "A1": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+     ],
+     "A1_equals_Lambda_graded": true,
+     "A2": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+     ],
+     "A2_equals_Lambda_graded": true,
+     "A3": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+     ],
+     "A3_equals_Lambda_graded": true,
+     "A5": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+     ],
+     "A5_equals_Lambda_graded": true
+    }
+   }
+  },
+  {
+   "metric": "K23",
+   "D": [
+    [
+     0,
+     2,
+     1,
+     1,
+     1
+    ],
+    [
+     2,
+     0,
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     0,
+     2,
+     2
+    ],
+    [
+     1,
+     1,
+     2,
+     0,
+     2
+    ],
+    [
+     1,
+     1,
+     2,
+     2,
+     0
+    ]
+   ],
+   "simple": {
+    "0": {
+     "Lambda": [
+      1,
+      4,
+      8,
+      14,
+      22,
+      34
+     ],
+     "A1": [
+      1,
+      3,
+      5,
+      9,
+      13,
+      21
+     ],
+     "A2": [
+      1,
+      4,
+      9,
+      18,
+      31,
+      52
+     ],
+     "A2_matches_shamash_graded": true,
+     "A3": [
+      1,
+      4,
+      9,
+      18,
+      31,
+      52
+     ],
+     "A3_matches_shamash_graded": true,
+     "A5": [
+      1,
+      4,
+      9,
+      18,
+      31,
+      52
+     ],
+     "A5_matches_shamash_graded": true
+    },
+    "1": {
+     "Lambda": [
+      1,
+      4,
+      8,
+      14,
+      22,
+      34
+     ],
+     "A1": [
+      1,
+      3,
+      5,
+      9,
+      13,
+      21
+     ],
+     "A2": [
+      1,
+      4,
+      9,
+      18,
+      31,
+      52
+     ],
+     "A2_matches_shamash_graded": true,
+     "A3": [
+      1,
+      4,
+      9,
+      18,
+      31,
+      52
+     ],
+     "A3_matches_shamash_graded": true,
+     "A5": [
+      1,
+      4,
+      9,
+      18,
+      31,
+      52
+     ],
+     "A5_matches_shamash_graded": true
+    },
+    "2": {
+     "Lambda": [
+      1,
+      3,
+      6,
+      10,
+      16,
+      24
+     ],
+     "A1": [
+      1,
+      2,
+      4,
+      6,
+      10,
+      14
+     ],
+     "A2": [
+      1,
+      3,
+      7,
+      13,
+      23,
+      37
+     ],
+     "A2_matches_shamash_graded": true,
+     "A3": [
+      1,
+      3,
+      7,
+      13,
+      23,
+      37
+     ],
+     "A3_matches_shamash_graded": true,
+     "A5": [
+      1,
+      3,
+      7,
+      13,
+      23,
+      37
+     ],
+     "A5_matches_shamash_graded": true
+    },
+    "3": {
+     "Lambda": [
+      1,
+      3,
+      6,
+      10,
+      16,
+      24
+     ],
+     "A1": [
+      1,
+      2,
+      4,
+      6,
+      10,
+      14
+     ],
+     "A2": [
+      1,
+      3,
+      7,
+      13,
+      23,
+      37
+     ],
+     "A2_matches_shamash_graded": true,
+     "A3": [
+      1,
+      3,
+      7,
+      13,
+      23,
+      37
+     ],
+     "A3_matches_shamash_graded": true,
+     "A5": [
+      1,
+      3,
+      7,
+      13,
+      23,
+      37
+     ],
+     "A5_matches_shamash_graded": true
+    },
+    "4": {
+     "Lambda": [
+      1,
+      3,
+      6,
+      10,
+      16,
+      24
+     ],
+     "A1": [
+      1,
+      2,
+      4,
+      6,
+      10,
+      14
+     ],
+     "A2": [
+      1,
+      3,
+      7,
+      13,
+      23,
+      37
+     ],
+     "A2_matches_shamash_graded": true,
+     "A3": [
+      1,
+      3,
+      7,
+      13,
+      23,
+      37
+     ],
+     "A3_matches_shamash_graded": true,
+     "A5": [
+      1,
+      3,
+      7,
+      13,
+      23,
+      37
+     ],
+     "A5_matches_shamash_graded": true
+    }
+   },
+   "lattice": {
+    "M(0)": {
+     "Lambda": [
+      5,
+      12,
+      22,
+      36,
+      56,
+      84
+     ],
+     "A1": [
+      5,
+      12,
+      22,
+      36,
+      56,
+      84
+     ],
+     "A1_equals_Lambda_graded": true,
+     "A2": [
+      5,
+      12,
+      22,
+      36,
+      56,
+      84
+     ],
+     "A2_equals_Lambda_graded": true,
+     "A3": [
+      5,
+      12,
+      22,
+      36,
+      56,
+      84
+     ],
+     "A3_equals_Lambda_graded": true,
+     "A5": [
+      5,
+      12,
+      22,
+      36,
+      56,
+      84
+     ],
+     "A5_equals_Lambda_graded": true
+    },
+    "two seeds": {
+     "Lambda": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "A1": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "A1_equals_Lambda_graded": true,
+     "A2": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "A2_equals_Lambda_graded": true,
+     "A3": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "A3_equals_Lambda_graded": true,
+     "A5": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "A5_equals_Lambda_graded": true
+    }
+   }
+  },
+  {
+   "metric": "random metric n=5",
+   "D": [
+    [
+     0,
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     0,
+     2,
+     1,
+     1
+    ],
+    [
+     1,
+     2,
+     0,
+     2,
+     2
+    ],
+    [
+     1,
+     1,
+     2,
+     0,
+     1
+    ],
+    [
+     1,
+     1,
+     2,
+     1,
+     0
+    ]
+   ],
+   "simple": {
+    "0": {
+     "Lambda": [
+      1,
+      5,
+      14,
+      38,
+      110,
+      326
+     ],
+     "A1": [
+      1,
+      4,
+      10,
+      28,
+      82,
+      244
+     ],
+     "A2": [
+      1,
+      5,
+      15,
+      43,
+      125,
+      369
+     ],
+     "A2_matches_shamash_graded": true,
+     "A3": [
+      1,
+      5,
+      15,
+      43,
+      125,
+      369
+     ],
+     "A3_matches_shamash_graded": true,
+     "A5": [
+      1,
+      5,
+      15,
+      43,
+      125,
+      369
+     ],
+     "A5_matches_shamash_graded": true
+    },
+    "1": {
+     "Lambda": [
+      1,
+      4,
+      12,
+      36,
+      108,
+      324
+     ],
+     "A1": [
+      1,
+      3,
+      9,
+      27,
+      81,
+      243
+     ],
+     "A2": [
+      1,
+      4,
+      13,
+      40,
+      121,
+      364
+     ],
+     "A2_matches_shamash_graded": true,
+     "A3": [
+      1,
+      4,
+      13,
+      40,
+      121,
+      364
+     ],
+     "A3_matches_shamash_graded": true,
+     "A5": [
+      1,
+      4,
+      13,
+      40,
+      121,
+      364
+     ],
+     "A5_matches_shamash_graded": true
+    },
+    "2": {
+     "Lambda": [
+      1,
+      2,
+      2,
+      2,
+      2,
+      2
+     ],
+     "A1": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "A2": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "A2_matches_shamash_graded": true,
+     "A3": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "A3_matches_shamash_graded": true,
+     "A5": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "A5_matches_shamash_graded": true
+    },
+    "3": {
+     "Lambda": [
+      1,
+      4,
+      12,
+      36,
+      108,
+      324
+     ],
+     "A1": [
+      1,
+      3,
+      9,
+      27,
+      81,
+      243
+     ],
+     "A2": [
+      1,
+      4,
+      13,
+      40,
+      121,
+      364
+     ],
+     "A2_matches_shamash_graded": true,
+     "A3": [
+      1,
+      4,
+      13,
+      40,
+      121,
+      364
+     ],
+     "A3_matches_shamash_graded": true,
+     "A5": [
+      1,
+      4,
+      13,
+      40,
+      121,
+      364
+     ],
+     "A5_matches_shamash_graded": true
+    },
+    "4": {
+     "Lambda": [
+      1,
+      4,
+      12,
+      36,
+      108,
+      324
+     ],
+     "A1": [
+      1,
+      3,
+      9,
+      27,
+      81,
+      243
+     ],
+     "A2": [
+      1,
+      4,
+      13,
+      40,
+      121,
+      364
+     ],
+     "A2_matches_shamash_graded": true,
+     "A3": [
+      1,
+      4,
+      13,
+      40,
+      121,
+      364
+     ],
+     "A3_matches_shamash_graded": true,
+     "A5": [
+      1,
+      4,
+      13,
+      40,
+      121,
+      364
+     ],
+     "A5_matches_shamash_graded": true
+    }
+   },
+   "lattice": {
+    "M(0)": {
+     "Lambda": [
+      5,
+      14,
+      38,
+      110,
+      326,
+      974
+     ],
+     "A1": [
+      5,
+      14,
+      38,
+      110,
+      326,
+      974
+     ],
+     "A1_equals_Lambda_graded": true,
+     "A2": [
+      5,
+      14,
+      38,
+      110,
+      326,
+      974
+     ],
+     "A2_equals_Lambda_graded": true,
+     "A3": [
+      5,
+      14,
+      38,
+      110,
+      326,
+      974
+     ],
+     "A3_equals_Lambda_graded": true,
+     "A5": [
+      5,
+      14,
+      38,
+      110,
+      326,
+      974
+     ],
+     "A5_equals_Lambda_graded": true
+    },
+    "two seeds": {
+     "Lambda": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "A1": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "A1_equals_Lambda_graded": true,
+     "A2": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "A2_equals_Lambda_graded": true,
+     "A3": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "A3_equals_Lambda_graded": true,
+     "A5": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "A5_equals_Lambda_graded": true
+    }
+   }
+  },
+  {
+   "metric": "plane points n=5, eps=0.05",
+   "D": [
+    [
+     0,
+     9,
+     8,
+     8,
+     2
+    ],
+    [
+     9,
+     0,
+     10,
+     4,
+     10
+    ],
+    [
+     8,
+     10,
+     0,
+     6,
+     7
+    ],
+    [
+     8,
+     4,
+     6,
+     0,
+     8
+    ],
+    [
+     2,
+     10,
+     7,
+     8,
+     0
+    ]
+   ],
+   "simple": {
+    "0": {
+     "Lambda": [
+      1,
+      5,
+      18,
+      64,
+      228,
+      812
+     ],
+     "A1": [
+      1,
+      4,
+      14,
+      50,
+      178,
+      634
+     ],
+     "A2": [
+      1,
+      5,
+      19,
+      69,
+      247,
+      881
+     ],
+     "A2_matches_shamash_graded": true,
+     "A3": [
+      1,
+      5,
+      19,
+      69,
+      247,
+      881
+     ],
+     "A3_matches_shamash_graded": true,
+     "A5": [
+      1,
+      5,
+      19,
+      69,
+      247,
+      881
+     ],
+     "A5_matches_shamash_graded": true
+    },
+    "1": {
+     "Lambda": [
+      1,
+      4,
+      14,
+      50,
+      178,
+      634
+     ],
+     "A1": [
+      1,
+      3,
+      11,
+      39,
+      139,
+      495
+     ],
+     "A2": [
+      1,
+      4,
+      15,
+      54,
+      193,
+      688
+     ],
+     "A2_matches_shamash_graded": true,
+     "A3": [
+      1,
+      4,
+      15,
+      54,
+      193,
+      688
+     ],
+     "A3_matches_shamash_graded": true,
+     "A5": [
+      1,
+      4,
+      15,
+      54,
+      193,
+      688
+     ],
+     "A5_matches_shamash_graded": true
+    },
+    "2": {
+     "Lambda": [
+      1,
+      4,
+      14,
+      50,
+      178,
+      634
+     ],
+     "A1": [
+      1,
+      3,
+      11,
+      39,
+      139,
+      495
+     ],
+     "A2": [
+      1,
+      4,
+      15,
+      54,
+      193,
+      688
+     ],
+     "A2_matches_shamash_graded": true,
+     "A3": [
+      1,
+      4,
+      15,
+      54,
+      193,
+      688
+     ],
+     "A3_matches_shamash_graded": true,
+     "A5": [
+      1,
+      4,
+      15,
+      54,
+      193,
+      688
+     ],
+     "A5_matches_shamash_graded": true
+    },
+    "3": {
+     "Lambda": [
+      1,
+      5,
+      18,
+      64,
+      228,
+      812
+     ],
+     "A1": [
+      1,
+      4,
+      14,
+      50,
+      178,
+      634
+     ],
+     "A2": [
+      1,
+      5,
+      19,
+      69,
+      247,
+      881
+     ],
+     "A2_matches_shamash_graded": true,
+     "A3": [
+      1,
+      5,
+      19,
+      69,
+      247,
+      881
+     ],
+     "A3_matches_shamash_graded": true,
+     "A5": [
+      1,
+      5,
+      19,
+      69,
+      247,
+      881
+     ],
+     "A5_matches_shamash_graded": true
+    },
+    "4": {
+     "Lambda": [
+      1,
+      5,
+      18,
+      64,
+      228,
+      812
+     ],
+     "A1": [
+      1,
+      4,
+      14,
+      50,
+      178,
+      634
+     ],
+     "A2": [
+      1,
+      5,
+      19,
+      69,
+      247,
+      881
+     ],
+     "A2_matches_shamash_graded": true,
+     "A3": [
+      1,
+      5,
+      19,
+      69,
+      247,
+      881
+     ],
+     "A3_matches_shamash_graded": true,
+     "A5": [
+      1,
+      5,
+      19,
+      69,
+      247,
+      881
+     ],
+     "A5_matches_shamash_graded": true
+    }
+   },
+   "lattice": {
+    "M(0)": {
+     "Lambda": [
+      5,
+      18,
+      64,
+      228,
+      812,
+      2892
+     ],
+     "A1": [
+      5,
+      18,
+      64,
+      228,
+      812,
+      2892
+     ],
+     "A1_equals_Lambda_graded": true,
+     "A2": [
+      5,
+      18,
+      64,
+      228,
+      812,
+      2892
+     ],
+     "A2_equals_Lambda_graded": true,
+     "A3": [
+      5,
+      18,
+      64,
+      228,
+      812,
+      2892
+     ],
+     "A3_equals_Lambda_graded": true,
+     "A5": [
+      5,
+      18,
+      64,
+      228,
+      812,
+      2892
+     ],
+     "A5_equals_Lambda_graded": true
+    },
+    "two seeds": {
+     "Lambda": [
+      2,
+      5,
+      18,
+      64,
+      228,
+      812
+     ],
+     "A1": [
+      2,
+      5,
+      18,
+      64,
+      228,
+      812
+     ],
+     "A1_equals_Lambda_graded": true,
+     "A2": [
+      2,
+      5,
+      18,
+      64,
+      228,
+      812
+     ],
+     "A2_equals_Lambda_graded": true,
+     "A3": [
+      2,
+      5,
+      18,
+      64,
+      228,
+      812
+     ],
+     "A3_equals_Lambda_graded": true,
+     "A5": [
+      2,
+      5,
+      18,
+      64,
+      228,
+      812
+     ],
+     "A5_equals_Lambda_graded": true
+    }
+   }
+  }
+ ]
+}
