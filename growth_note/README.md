@@ -1,6 +1,6 @@
 # Code for "Exponential distance matrices and the growth of resolutions over tiled orders"
 
-Python programs behind the computations (Section 8) of the note by V. Zhuravlev and D. Zhuravlev. None of the proofs
+Python programs behind the computations (Section 8) of the note by D. Zhuravlev and V. Zhuravlev. None of the proofs
 depend on these computations. The code is released under the MIT licence of this repository (`../LICENSE`); it
 needs numpy, scipy, networkx and sympy (`../requirements.txt`, Python 3.14).
 

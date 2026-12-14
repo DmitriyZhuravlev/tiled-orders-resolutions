@@ -70,4 +70,4 @@ MIT, see `LICENSE`.
 ## Companion note
 
 The folder `growth_note/` contains the code and results for the note *Exponential distance matrices and the growth
-of resolutions over tiled orders* by V. Zhuravlev and D. Zhuravlev; see `growth_note/README.md`.
+of resolutions over tiled orders* by D. Zhuravlev and V. Zhuravlev; see `growth_note/README.md`.
