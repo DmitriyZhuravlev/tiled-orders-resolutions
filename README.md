@@ -1,7 +1,7 @@
 # Code for "Minimal projective resolutions of irreducible lattices over tiled orders of integer metrics: Voronoi diagrams, trees and odd cycles"
 
 Python programs behind the computational checks (Appendix B) and the computed figures (Figs. 1–2) of the paper by
-V. Zhuravlov and D. Zhuravlev. None of the proofs depend on these computations.
+V. Zhuravlev and D. Zhuravlev. None of the proofs depend on these computations.
 
 The code was written by Dmitriy Zhuravlev and is released under the MIT licence.
 
